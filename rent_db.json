@@ -19,22 +19,30 @@
   "floor": 4,
   "year": 1973,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 93000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1973 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1973 - ask for the survey"
   ],
   "plus": [
+   "Sunny side",
    "3 min to station",
    "No key money"
   ],
-  "score": 84.2,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 92.2,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "南",
+  "fixed_term": false,
+  "conditions": "保証人不要 / 子供可 / 独身可 / 事務所可 ※事務所として契約される場合の仲介手数料はアイコン表示と異なる場合がございますので詳しくは物件お取り扱い不動産会社にお問合せください。 保証委託料（賃料総額に対し、初回額50％、月額2％）。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_0000000790000000007322830026": {
   "id": "CHINTAI_0000000790000000007322830026",
@@ -56,19 +64,30 @@
   "floor": 5,
   "year": 1986,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 124000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1986 - ask for the survey",
-   "Details not checked yet"
+   "Asbestos risk: built 1986 - ask for the survey"
   ],
-  "plus": [],
-  "score": 71.9,
+  "plus": [
+   "Elevator",
+   "Foreigners accepted",
+   "Sunny side"
+  ],
+  "score": 91.9,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "南",
+  "fixed_term": false,
+  "conditions": "保証人不要 / 家賃保証会社利用必須 / 外国人可 / シニア相談可 / 独身可 保証委託料（賃料総額に対し、初回額50％、月額2％）。",
+  "extras_text": "付属設備(バイク置き場:5,000円) / その他費用(月額損害保険料等:1,150円)",
+  "extras": 0,
+  "detail_ok": true,
+  "foreign_ok": true
  },
  "CHINTAI_C010087010000005042677450001": {
   "id": "CHINTAI_C010087010000005042677450001",
@@ -90,19 +109,26 @@
   "floor": 1,
   "year": 1995,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 116000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1995 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1995 - ask for the survey"
   ],
   "plus": [],
   "score": 72.1,
-  "verdict": "match",
-  "kachidoki": false
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "",
+  "fixed_term": false,
+  "conditions": "★インターネット上の物件はほぼ全てご紹介可能です★現地待ち合わせ、オンライン内見、オンライン申し込みも対応可能★お気軽にご相談ください♪お部屋探しはタウンハウジング新小岩店にお任せください！★",
+  "extras_text": "その他費用(室内清掃費用:60,500円)",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010087000000005101962280001": {
   "id": "CHINTAI_C010087000000005101962280001",
@@ -124,22 +150,30 @@
   "floor": 3,
   "year": 1991,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 130000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1991 - ask for the survey",
-   "Details not checked yet"
+   "Asbestos risk: built 1991 - ask for the survey"
   ],
   "plus": [
+   "Elevator",
+   "Sunny side",
    "3 min to station",
    "No key money"
   ],
-  "score": 84.7,
+  "score": 89.7,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "南西",
+  "fixed_term": false,
+  "conditions": "保証人不要 ★インターネット上の物件はほぼ全てご紹介可能★京成本線・京成押上線快速特急停車駅の好立地♪【タウンハウジング青砥店】にてご対応★現地待ち合わせ、オンライン内見、オンライン申し込みも対応可能★",
+  "extras_text": "その他費用(鍵交換:44,000円) / その他費用(コールセンター:1,100円)",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010087010000005042640780001": {
   "id": "CHINTAI_C010087010000005042640780001",
@@ -161,20 +195,28 @@
   "floor": 2,
   "year": 2022,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 119000,
   "kill": [],
   "warn": [
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting"
   ],
   "plus": [
+   "Sunny side",
    "5 min to station"
   ],
-  "score": 71.2,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 79.2,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "南",
+  "fixed_term": false,
+  "conditions": "二人入居可 / 保証人不要 / 独身可 ★インターネット上の物件はほぼ全てご紹介可能です★現地待ち合わせ、オンライン内見、オンライン申し込みも対応可能★お気軽にご相談ください♪お部屋探しはタウンハウジング新小岩店にお任せください！★",
+  "extras_text": "その他費用(鍵交換:25,200円) / その他費用(室内清掃費用:55,000円)",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_0000000790000000008801600006": {
   "id": "CHINTAI_0000000790000000008801600006",
@@ -196,20 +238,28 @@
   "floor": 2,
   "year": 2022,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 119000,
   "kill": [],
   "warn": [
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting"
   ],
   "plus": [
+   "Sunny side",
    "5 min to station"
   ],
-  "score": 71.2,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 79.2,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "南",
+  "fixed_term": false,
+  "conditions": "保証人不要 / 家賃保証会社利用必須 / シニア相談可 / 独身可 保証会社加入要(初回月額総額50%、月次月額総額1.5%)。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_0000000790000000008801600003": {
   "id": "CHINTAI_0000000790000000008801600003",
@@ -231,20 +281,28 @@
   "floor": 1,
   "year": 2022,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 116000,
   "kill": [],
   "warn": [
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting"
   ],
   "plus": [
+   "Sunny side",
    "5 min to station"
   ],
-  "score": 72.4,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 80.4,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "南",
+  "fixed_term": false,
+  "conditions": "契約時、ルームクリーニング料金55,000円。敷金なし。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010087030000005062630380001": {
   "id": "CHINTAI_C010087030000005062630380001",
@@ -266,20 +324,29 @@
   "floor": 1,
   "year": 2025,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 124000,
   "kill": [],
   "warn": [
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting"
   ],
   "plus": [
+   "Foreigners accepted",
    "No key money"
   ],
-  "score": 66.9,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 78.9,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "",
+  "fixed_term": false,
+  "conditions": "ペット相談可（飼育の場合：敷金1ヶ月増） / 二人入居可 / 保証人不要 / 外国人可 / 独身可 お一人お一人様に合ったお部屋をお探し致します。分からない事は何でもご相談下さいませ！",
+  "extras_text": "敷金積み増し(ペット飼育:1ヶ月) / その他費用(鍵交換:16,500円) / その他費用(室内清掃費用:49,500円) / その他費用(ＩＣロック電池（初回）:2,750円)",
+  "extras": 0,
+  "detail_ok": true,
+  "foreign_ok": true
  },
  "CHINTAI_C010087030000005062678920001": {
   "id": "CHINTAI_C010087030000005062678920001",
@@ -301,20 +368,27 @@
   "floor": 1,
   "year": 2009,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 115000,
   "kill": [],
   "warn": [
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting"
   ],
   "plus": [
    "5 min to station"
   ],
-  "score": 80.8,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 82.8,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "東",
+  "fixed_term": false,
+  "conditions": "二人入居可 / 保証人不要 / 独身可 お一人お一人様に合ったお部屋をお探し致します。分からない事は何でもご相談下さいませ！",
+  "extras_text": "その他費用(鍵交換:33,000円) / その他費用(ムシ駆除施工代:16,500円) / その他費用(除菌・消臭サービス:16,500円) / その他費用(あんしんサポート24:1,650円)",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_0000000590000000007136750015": {
   "id": "CHINTAI_0000000590000000007136750015",
@@ -336,19 +410,27 @@
   "floor": 6,
   "year": 1991,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 125000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1991 - ask for the survey",
-   "Details not checked yet"
+   "Asbestos risk: built 1991 - ask for the survey"
   ],
-  "plus": [],
-  "score": 67.5,
+  "plus": [
+   "Elevator"
+  ],
+  "score": 68.5,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "西",
+  "fixed_term": false,
+  "conditions": "友人同士可 / ルームシェア可 / 保証人不要 / 家賃保証会社利用必須 / 子供可 / 独身可 保証委託料（賃料総額に対し、初回額50％、月額2％）。",
+  "extras_text": "その他費用(月額損害保険料等:1,150円)",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_0000000590000000001501110010": {
   "id": "CHINTAI_0000000590000000001501110010",
@@ -370,19 +452,29 @@
   "floor": 4,
   "year": 1989,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 116000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1989 - ask for the survey",
-   "Details not checked yet"
+   "Asbestos risk: built 1989 - ask for the survey"
   ],
-  "plus": [],
-  "score": 72.4,
+  "plus": [
+   "Elevator",
+   "Foreigners accepted"
+  ],
+  "score": 85.4,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "西",
+  "fixed_term": false,
+  "conditions": "家賃保証会社利用必須 / 外国人可 / シニア相談可 / 子供可 / 独身可 退去時の清掃費実費。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true,
+  "foreign_ok": true
  },
  "CHINTAI_C010087030000005062663310001": {
   "id": "CHINTAI_C010087030000005062663310001",
@@ -404,21 +496,28 @@
   "floor": 5,
   "year": 2006,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 127500,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 2006 - ask for the survey",
-   "Details not checked yet"
+   "Asbestos risk: built 2006 - ask for the survey"
   ],
   "plus": [
+   "Elevator",
    "4 min to station"
   ],
-  "score": 70.8,
+  "score": 72.8,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "東",
+  "fixed_term": false,
+  "conditions": "二人入居可 / 保証人不要 / 独身可 周辺環境も詳しくご案内いたします！豊富な物件情報で楽しいお部屋探しをするならタウンハウジング秋葉原店へ！",
+  "extras_text": "その他費用(室内清掃費用:49,500円) / その他費用(放送受信料:550円)",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_0000003910000000002038250001": {
   "id": "CHINTAI_0000003910000000002038250001",
@@ -440,19 +539,29 @@
   "floor": 1,
   "year": 1935,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 95000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1935 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1935 - ask for the survey"
   ],
-  "plus": [],
-  "score": 81.0,
-  "verdict": "match",
-  "kachidoki": false
+  "plus": [
+   "Foreigners accepted"
+  ],
+  "score": 94.0,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "西",
+  "fixed_term": false,
+  "conditions": "家賃保証会社利用必須 / 外国人可 / 留学生可 保証会社加入要(初回月額総額50%、月次月額総額3%)。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true,
+  "foreign_ok": true
  },
  "CHINTAI_C010086960000005140347170001": {
   "id": "CHINTAI_C010086960000005140347170001",
@@ -474,20 +583,28 @@
   "floor": 2,
   "year": 2013,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 93000,
   "kill": [],
   "warn": [
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting"
   ],
   "plus": [
+   "Sunny side",
    "5 min to station"
   ],
-  "score": 81.1,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 87.1,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "南東",
+  "fixed_term": false,
+  "conditions": "二人入居可 / 保証人不要 / 独身可 一部費用クレジット決済可能！詳しくは、お問い合わせくださいませ。",
+  "extras_text": "その他費用(鍵交換:28,600円) / その他費用(リブリクラブ:7,700円) / その他費用(室内消毒:16,500円)",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010094240661720005533600001": {
   "id": "CHINTAI_C010094240661720005533600001",
@@ -509,19 +626,26 @@
   "floor": 3,
   "year": 1993,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 96000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1993 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1993 - ask for the survey"
   ],
   "plus": [],
   "score": 81.7,
-  "verdict": "match",
-  "kachidoki": false
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "",
+  "fixed_term": false,
+  "conditions": "ペット相談可 / 家賃保証会社利用必須 角地（なし） 契約事務手数料11000円 鍵交換代27500円 水道使用料3000円(月額) 24時間サポート代1650円(月額) ペット飼育の場合：敷金+1ヶ月(償却) 更新事務手数料０．２５ヶ月分＋税",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010094550872540002181630001": {
   "id": "CHINTAI_C010094550872540002181630001",
@@ -543,21 +667,29 @@
   "floor": 5,
   "year": 1995,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 130000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1995 - ask for the survey",
-   "Details not checked yet"
+   "Asbestos risk: built 1995 - ask for the survey"
   ],
   "plus": [
+   "Elevator",
+   "Sunny side",
    "4 min to station"
   ],
-  "score": 69.7,
+  "score": 77.7,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "南",
+  "fixed_term": false,
+  "conditions": "二人入居可 / 保証人不要 角地（なし） 夜間休日サポート9900円 ▼ご予約・ご相談等は、公式ライン(無料通話有)でのご連絡可▼お家賃・初期費用や審査などの交渉等は当然頑張らせて頂きますが、その他ご要望等ございましたら何なりとお申し付け下さいませ▼他社様の物件も含め一都三県エリア関係なくまとめてご紹介等も可能になります▼事業用不動産（店舗・事務所etc..）や法人契約もご対応可能になります▼現地集合現地解散Ok◎▼",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010094550872540002179090001": {
   "id": "CHINTAI_C010094550872540002179090001",
@@ -579,20 +711,28 @@
   "floor": 3,
   "year": 2016,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 122000,
   "kill": [],
   "warn": [
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting"
   ],
   "plus": [
+   "Sunny side",
    "5 min to station"
   ],
-  "score": 76.2,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 81.2,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "南西",
+  "fixed_term": false,
+  "conditions": "二人入居可 / 保証人不要 角地（なし） 鍵交換代62700円 快適安心倶楽部1650円(月額) ▼ご予約・ご相談等は、公式ライン(無料通話有)でのご連絡可▼お家賃・初期費用や審査などの交渉等は当然頑張らせて頂きますが、その他ご要望等ございましたら何なりとお申し付け下さいませ▼他社様の物件も含め一都三県エリア関係なくまとめてご紹介等も可能になります▼事業用不動産（店舗・事務所etc..）や法人契約もご対応可能になります▼現地集合現地解散Ok◎▼",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010094240661720005543710001": {
   "id": "CHINTAI_C010094240661720005543710001",
@@ -614,19 +754,26 @@
   "floor": 2,
   "year": 1980,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 95000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1980 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1980 - ask for the survey"
   ],
   "plus": [],
-  "score": 82.5,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 84.5,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "東",
+  "fixed_term": false,
+  "conditions": "家賃保証会社利用必須 角地（なし） 鍵交換代22000円 駐輪場（無料）",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010094360000013601226570001": {
   "id": "CHINTAI_C010094360000013601226570001",
@@ -648,19 +795,26 @@
   "floor": 3,
   "year": 1993,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 99000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1993 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1993 - ask for the survey"
   ],
   "plus": [],
   "score": 80.5,
-  "verdict": "match",
-  "kachidoki": false
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "",
+  "fixed_term": false,
+  "conditions": "ペット相談可（飼育の場合：敷金1ヶ月増） / 二人入居可 / 保証人不要 / 独身可 足立区・葛飾区 情報量ナンバーワン！東京メトロ千代田線 JR常磐線 つくばエクスプレスでのお部屋探しはタウンハウジング綾瀬店にお任せ下さい！ステキなお部屋探しを全力でサポート致します！",
+  "extras_text": "敷金積み増し(ペット飼育:1ヶ月) / その他費用(鍵交換:27,500円) / その他費用(契約事務手数料:5,500円) / その他費用(保証会社月額利用料:800円) / その他費用(リロレント:1,100円)",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010087040000005121626630001": {
   "id": "CHINTAI_C010087040000005121626630001",
@@ -682,20 +836,27 @@
   "floor": 3,
   "year": 2017,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 125000,
   "kill": [],
   "warn": [
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting"
   ],
   "plus": [
    "4 min to station"
   ],
   "score": 77.2,
-  "verdict": "match",
-  "kachidoki": false
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "北東",
+  "fixed_term": false,
+  "conditions": "二人入居可 江戸川区・江東区・市川市・浦安市 情報量ナンバーワン！東京メトロ東西線 都営新宿線 JR京葉線でのお部屋探しはタウンハウジング西葛西店にお任せ下さい！ステキなお部屋探しを全力でサポート致します！",
+  "extras_text": "その他費用(鍵交換:33,000円) / その他費用(21時間生活サポート:19,800円)",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010101971310170005519940001": {
   "id": "CHINTAI_C010101971310170005519940001",
@@ -717,20 +878,28 @@
   "floor": 3,
   "year": 2016,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 122000,
   "kill": [],
   "warn": [
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting"
   ],
   "plus": [
+   "Sunny side",
    "5 min to station"
   ],
-  "score": 76.2,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 81.2,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "南西",
+  "fixed_term": false,
+  "conditions": "二人入居可 / 家賃保証会社利用必須 角地（なし） 退去時クリーニング代60568円 退去時エアコンクリーニング代15400円 鍵交換代62700円 快適安心倶楽部1650円(月額) 少額短期保険：17,900円～23,100円（2年） ※短期解約違約金1年未満1ヶ月分",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_0000000590000000003697010004": {
   "id": "CHINTAI_0000000590000000003697010004",
@@ -752,21 +921,28 @@
   "floor": 3,
   "year": 1979,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 127000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1979 - ask for the survey",
-   "Details not checked yet"
+   "Asbestos risk: built 1979 - ask for the survey"
   ],
   "plus": [
+   "Elevator",
    "3 min to station"
   ],
-  "score": 71.8,
+  "score": 73.8,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "東",
+  "fixed_term": false,
+  "conditions": "家賃保証会社利用必須 / 子供可 / 独身可 要火災保険。保証会社加入要(家賃の50％)。清掃費実費。",
+  "extras_text": "付属設備(駐輪場代金:330円)",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010087000000005101969130001": {
   "id": "CHINTAI_C010087000000005101969130001",
@@ -788,21 +964,30 @@
   "floor": 3,
   "year": 1979,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 127000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1979 - ask for the survey",
-   "Details not checked yet"
+   "Asbestos risk: built 1979 - ask for the survey"
   ],
   "plus": [
+   "Elevator",
+   "Foreigners accepted",
    "3 min to station"
   ],
-  "score": 71.8,
+  "score": 85.8,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "東",
+  "fixed_term": false,
+  "conditions": "二人入居可 / 保証人不要 / 外国人可 / 独身可 ★インターネット上の物件はほぼ全てご紹介可能★京成本線・京成押上線快速特急停車駅の好立地♪【タウンハウジング青砥店】にてご対応★現地待ち合わせ、オンライン内見、オンライン申し込みも対応可能★",
+  "extras_text": "付属設備(駐輪場代金:330円)※月あたり料金 / その他費用(24時間サポート:16,500円)",
+  "extras": 0,
+  "detail_ok": true,
+  "foreign_ok": true
  },
  "CHINTAI_0000000820000000007250920003": {
   "id": "CHINTAI_0000000820000000007250920003",
@@ -824,21 +1009,30 @@
   "floor": 3,
   "year": 1993,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 85000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1993 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1993 - ask for the survey"
   ],
   "plus": [
+   "Foreigners accepted",
    "5 min to station"
   ],
-  "score": 77.5,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 91.5,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "東",
+  "fixed_term": false,
+  "conditions": "保証人不要 / 家賃保証会社利用必須 / 外国人可 / 子供可 / 独身可 保証委託料（賃料総額に対し、初回額50％、月額2％）。",
+  "extras_text": "その他費用(月額損害保険料等:980円)",
+  "extras": 0,
+  "detail_ok": true,
+  "foreign_ok": true
  },
  "CHINTAI_0000000870000000006935690003": {
   "id": "CHINTAI_0000000870000000006935690003",
@@ -860,18 +1054,25 @@
   "floor": 2,
   "year": 2012,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 125000,
   "kill": [],
   "warn": [
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting"
   ],
   "plus": [],
-  "score": 72.2,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 73.2,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "西",
+  "fixed_term": false,
+  "conditions": "ペット相談可（飼育の場合：敷金1ヶ月増） / 家賃保証会社利用必須 / 独身可 保証会社要(初回、月額総賃料の40%、更新料1万円/年)。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010094240661720005517420001": {
   "id": "CHINTAI_C010094240661720005517420001",
@@ -893,18 +1094,30 @@
   "floor": 1,
   "year": 2017,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 117000,
-  "kill": [],
-  "warn": [
-   "Details not checked yet"
+  "kill": [
+   "No foreigners"
   ],
-  "plus": [],
-  "score": 71.2,
-  "verdict": "match",
-  "kachidoki": false
+  "warn": [
+   "Elevator not listed - ask before visiting"
+  ],
+  "plus": [
+   "Foreigners accepted"
+  ],
+  "score": 43.2,
+  "verdict": "reject",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "北",
+  "fixed_term": false,
+  "conditions": "二人入居可 / 保証人不要 角地（なし） 鍵交換代19800円 社宅関連：社宅：可 法人契約：可 外国籍不可 生活保護不可 喫煙可：（条件付き） 退去時クロス貼替１００％",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true,
+  "foreign_ok": true
  },
  "CHINTAI_0000000720000000000213920005": {
   "id": "CHINTAI_0000000720000000000213920005",
@@ -926,20 +1139,29 @@
   "floor": 2,
   "year": 2023,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 127000,
   "kill": [],
   "warn": [
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting"
   ],
   "plus": [
+   "Foreigners accepted",
    "No key money"
   ],
-  "score": 72.6,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 85.6,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "西",
+  "fixed_term": false,
+  "conditions": "家賃保証会社利用必須 / 外国人可 フリーレント（1ヶ月）※家賃無料 保証会社加入要(賃料+管理費の80%)。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true,
+  "foreign_ok": true
  },
  "CHINTAI_0000000620000000001063630019": {
   "id": "CHINTAI_0000000620000000001063630019",
@@ -961,19 +1183,28 @@
   "floor": 5,
   "year": 1972,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 130000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1972 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1972 - ask for the survey"
   ],
-  "plus": [],
-  "score": 68.8,
-  "verdict": "match",
-  "kachidoki": false
+  "plus": [
+   "Sunny side"
+  ],
+  "score": 76.8,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "南",
+  "fixed_term": false,
+  "conditions": "友人同士可 / 保証人不要 / 家賃保証会社利用必須 / シニア相談可 / 子供可 / 独身可 保証会社加入要(初回月額総額50%、月次月額総額2%)。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_0000000620000000001063630014": {
   "id": "CHINTAI_0000000620000000001063630014",
@@ -995,19 +1226,27 @@
   "floor": 4,
   "year": 1972,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 130000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1972 - ask for the survey",
-   "Details not checked yet"
+   "Asbestos risk: built 1972 - ask for the survey"
   ],
-  "plus": [],
-  "score": 69.5,
+  "plus": [
+   "Elevator"
+  ],
+  "score": 70.5,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "西",
+  "fixed_term": false,
+  "conditions": "家賃保証会社利用必須 / 子供可 / 独身可 保証会社加入要(初回月額総額50%、月次月額総額2%)。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010086960000005141758800001": {
   "id": "CHINTAI_C010086960000005141758800001",
@@ -1029,18 +1268,25 @@
   "floor": 11,
   "year": 2018,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 128500,
   "kill": [],
-  "warn": [
-   "Details not checked yet"
+  "warn": [],
+  "plus": [
+   "Elevator"
   ],
-  "plus": [],
   "score": 63.2,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "北",
+  "fixed_term": false,
+  "conditions": "二人入居可 / 保証人不要 一部費用クレジット決済可能！詳しくは、お問い合わせくださいませ。",
+  "extras_text": "その他費用(鍵セット料:3,300円) / その他費用(24時間サポート:330円) / その他費用(収納手数料:170円)",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_0000000720000000001367090007": {
   "id": "CHINTAI_0000000720000000001367090007",
@@ -1062,19 +1308,28 @@
   "floor": 3,
   "year": 1993,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 85000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1993 - ask for the survey",
-   "Details not checked yet"
+   "Asbestos risk: built 1993 - ask for the survey"
   ],
-  "plus": [],
-  "score": 70.1,
+  "plus": [
+   "Elevator",
+   "Sunny side"
+  ],
+  "score": 78.1,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "南",
+  "fixed_term": false,
+  "conditions": "家賃保証会社利用必須 / 独身可 保証委託料（賃料総額に対し、初回額50％、月額2％）。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010099981111080071751210001": {
   "id": "CHINTAI_C010099981111080071751210001",
@@ -1096,18 +1351,25 @@
   "floor": 6,
   "year": 2026,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 121000,
   "kill": [],
-  "warn": [
-   "Details not checked yet"
+  "warn": [],
+  "plus": [
+   "Elevator"
   ],
-  "plus": [],
   "score": 61.2,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "",
+  "fixed_term": false,
+  "conditions": "家賃保証会社利用必須 角地（なし） 初期費用クレジット支払可能。問合せ当日でもご対応可能。土日祝日は混み合いますのでお早めにご予約ください。他社掲載物件もまとめてご紹介可能です。当店は家主強制でない場合、消毒・抗菌代や安心サポート代など不要費用は一切不要。オンライン案内可。写真・動画送付、WEB契約等来店不要でご契約可能。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010099981111080071741450001": {
   "id": "CHINTAI_C010099981111080071741450001",
@@ -1129,18 +1391,26 @@
   "floor": 3,
   "year": 2026,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 122000,
   "kill": [],
-  "warn": [
-   "Details not checked yet"
+  "warn": [],
+  "plus": [
+   "Elevator",
+   "Sunny side"
   ],
-  "plus": [],
-  "score": 60.8,
+  "score": 66.8,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "南東",
+  "fixed_term": false,
+  "conditions": "ペット相談可 / 保証人不要 角地（なし） 初期費用クレジット支払可能。問合せ当日でもご対応可能。土日祝日は混み合いますのでお早めにご予約ください。他社掲載物件もまとめてご紹介可能です。当店は家主強制でない場合、消毒・抗菌代や安心サポート代など不要費用は一切不要。オンライン案内可。写真・動画送付、WEB契約等来店不要でご契約可能。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010099981111080071726860001": {
   "id": "CHINTAI_C010099981111080071726860001",
@@ -1162,18 +1432,25 @@
   "floor": 2,
   "year": 2026,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 121000,
   "kill": [],
-  "warn": [
-   "Details not checked yet"
+  "warn": [],
+  "plus": [
+   "Elevator"
   ],
-  "plus": [],
   "score": 61.2,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "",
+  "fixed_term": false,
+  "conditions": "保証人不要 角地（なし） 初期費用クレジット支払可能。問合せ当日でもご対応可能。土日祝日は混み合いますのでお早めにご予約ください。他社掲載物件もまとめてご紹介可能です。当店は家主強制でない場合、消毒・抗菌代や安心サポート代など不要費用は一切不要。オンライン案内可。写真・動画送付、WEB契約等来店不要でご契約可能。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010099981111080071720260001": {
   "id": "CHINTAI_C010099981111080071720260001",
@@ -1195,18 +1472,26 @@
   "floor": 8,
   "year": 2026,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 123000,
   "kill": [],
-  "warn": [
-   "Details not checked yet"
+  "warn": [],
+  "plus": [
+   "Elevator",
+   "Sunny side"
   ],
-  "plus": [],
-  "score": 60.4,
+  "score": 66.4,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "南東",
+  "fixed_term": false,
+  "conditions": "ペット相談可 / 家賃保証会社利用必須 角地（なし） 初期費用クレジット支払可能。問合せ当日でもご対応可能。土日祝日は混み合いますのでお早めにご予約ください。他社掲載物件もまとめてご紹介可能です。当店は家主強制でない場合、消毒・抗菌代や安心サポート代など不要費用は一切不要。オンライン案内可。写真・動画送付、WEB契約等来店不要でご契約可能。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010086950403220005446070001": {
   "id": "CHINTAI_C010086950403220005446070001",
@@ -1228,19 +1513,26 @@
   "floor": 3,
   "year": 1975,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 79000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1975 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1975 - ask for the survey"
   ],
   "plus": [],
-  "score": 92.3,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 94.3,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "東",
+  "fixed_term": false,
+  "conditions": "二人入居可 / 家賃保証会社利用可 角地（なし） 管理サポート料（２年）26000円 更新事務手数料11000円 鍵交換代23100円 家から280mのところに江東大島郵便局があります。室内設備はエアコン・システムキッチンなど大変充実しております。二人で入居して光熱費も生活費も抑えられるお住まい。ダニやカビの発生しづらい、フローリング物件です。江東区にある都営新宿線大島の近くに賃貸住宅をお求めなら、お任せ下さい。経験と知識が豊富なスタッフが、皆様のご来店をお待ちしております。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_0000000590000000002812100001": {
   "id": "CHINTAI_0000000590000000002812100001",
@@ -1262,21 +1554,28 @@
   "floor": 2,
   "year": 2004,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 116000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 2004 - ask for the survey",
-   "Details not checked yet"
+   "Asbestos risk: built 2004 - ask for the survey"
   ],
   "plus": [
+   "Elevator",
    "1 min to station"
   ],
-  "score": 82.6,
+  "score": 84.6,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "東",
+  "fixed_term": false,
+  "conditions": "ペット相談可（飼育の場合：敷金1ヶ月増） / 友人同士可 / シニア相談可 / 独身可 / 事務所可 ※事務所として契約される場合の仲介手数料はアイコン表示と異なる場合がございますので詳しくは物件お取り扱い不動産会社にお問合せください。 居室フローリング。室内に洗濯機置場あり。清掃費実費。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010086950403220005512010001": {
   "id": "CHINTAI_C010086950403220005512010001",
@@ -1298,19 +1597,26 @@
   "floor": 2,
   "year": 1998,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 92000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1998 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1998 - ask for the survey"
   ],
   "plus": [],
   "score": 76.3,
-  "verdict": "match",
-  "kachidoki": false
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "北東",
+  "fixed_term": false,
+  "conditions": "二人入居可 / 家賃保証会社利用可 角地（なし） 管理サポート料（２年分）26000円 事務手数料（更新時）11000円 鍵交換代17600円 ファミリーマート 南砂六丁目店まで徒歩6分と近場にコンビニがあるのもポイント。来客時にはTVインターホンで訪問者の顔を確認することができます。室内設備はエアコン・システムキッチンなど充実した設備を備え付けています。どういった生活を送りたいか。それも住まい選びでは必要な要素です。新しい住まいでの快適な生活を、当社スタッフがお手伝い致します。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_0000000590000000001432230003": {
   "id": "CHINTAI_0000000590000000001432230003",
@@ -1332,21 +1638,28 @@
   "floor": 3,
   "year": 1990,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 98000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1990 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1990 - ask for the survey"
   ],
   "plus": [
    "3 min to station"
   ],
-  "score": 78.3,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 80.3,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "東",
+  "fixed_term": false,
+  "conditions": "家賃保証会社利用必須 / 独身可 保証委託料（賃料総額に対し、初回額50％、月額2％）。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_0000006510000000002524690004": {
   "id": "CHINTAI_0000006510000000002524690004",
@@ -1368,19 +1681,27 @@
   "floor": 3,
   "year": 1981,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 120000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1981 - ask for the survey",
-   "Details not checked yet"
+   "Asbestos risk: built 1981 - ask for the survey"
   ],
-  "plus": [],
+  "plus": [
+   "Elevator"
+  ],
   "score": 67.6,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "北東",
+  "fixed_term": false,
+  "conditions": "友人同士可 / 子供可 / 独身可 エレベーターあり。二人入居可。角部屋。清掃費実費。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010104950000021240139590001": {
   "id": "CHINTAI_C010104950000021240139590001",
@@ -1402,22 +1723,30 @@
   "floor": 9,
   "year": 1973,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 130000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1973 - ask for the survey",
-   "Details not checked yet"
+   "Asbestos risk: built 1973 - ask for the survey"
   ],
   "plus": [
    "NEAR KACHIDOKI",
+   "Elevator",
+   "Sunny side",
    "4 min to station"
   ],
-  "score": 88.1,
+  "score": 93.1,
   "verdict": "match",
-  "kachidoki": true
+  "kachidoki": true,
+  "elevator": true,
+  "direction": "南西",
+  "fixed_term": false,
+  "conditions": "・24時間緊急対応:16,500円(税込)",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010094240661720005514870001": {
   "id": "CHINTAI_C010094240661720005514870001",
@@ -1439,21 +1768,28 @@
   "floor": 5,
   "year": 1979,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 105000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1979 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1979 - ask for the survey"
   ],
   "plus": [
    "5 min to station"
   ],
-  "score": 74.6,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 76.6,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "東",
+  "fixed_term": false,
+  "conditions": "家賃保証会社利用必須 / 事務所可 ※事務所として契約される場合の仲介手数料はアイコン表示と異なる場合がございますので詳しくは物件お取り扱い不動産会社にお問合せください。 角地（なし） 鍵交換代19800円 水道料3000円(月額) 更新事務手数料０．５ヶ月分かかります。１年以内の短期解約損害金１ヶ月分かかります。 クロス等のヤニ汚れは経年劣化に関係なく張替え費用を請求します。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010096740000014671077930001": {
   "id": "CHINTAI_C010096740000014671077930001",
@@ -1475,21 +1811,29 @@
   "floor": 3,
   "year": 2001,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 130000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 2001 - ask for the survey",
-   "Details not checked yet"
+   "Asbestos risk: built 2001 - ask for the survey"
   ],
   "plus": [
+   "Elevator",
+   "Sunny side",
    "No key money"
   ],
-  "score": 67.4,
+  "score": 73.4,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "南東",
+  "fixed_term": false,
+  "conditions": "★お部屋探しはタウンハウジングへ★創業46年の信頼と、首都圏直営139店舗のネットワークで、お客様のご要望にお応えします",
+  "extras_text": "その他費用(鍵交換費用:21,600円)",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010091160000004602409120001": {
   "id": "CHINTAI_C010091160000004602409120001",
@@ -1511,21 +1855,29 @@
   "floor": 4,
   "year": 1979,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 100000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1979 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1979 - ask for the survey"
   ],
   "plus": [
+   "Sunny side",
    "No key money"
   ],
-  "score": 79.0,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 85.0,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "南東",
+  "fixed_term": false,
+  "conditions": "二人入居可 / 保証人不要 / 独身可 初期費用クレジット決済可（一部）/ＩＴ重説対応/オンライン相談・内見可",
+  "extras_text": "その他費用(鍵交換:33,000円) / その他費用(室内清掃費用:49,500円) / その他費用(除菌・消臭:16,500円) / その他費用(エアコン分解清掃:16,500円) / その他費用(安心サポート:1,100円)",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010086820000004581778560001": {
   "id": "CHINTAI_C010086820000004581778560001",
@@ -1547,19 +1899,28 @@
   "floor": 6,
   "year": 1972,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 119000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1972 - ask for the survey",
-   "Details not checked yet"
+   "Asbestos risk: built 1972 - ask for the survey"
   ],
-  "plus": [],
-  "score": 62.8,
+  "plus": [
+   "Elevator",
+   "Sunny side"
+  ],
+  "score": 70.8,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "南",
+  "fixed_term": false,
+  "conditions": "保証人不要 ※再契約相談可能",
+  "extras_text": "その他費用(ムシ駆除サービス:16,500円) / その他費用(抗菌施工:16,500円) / その他費用(投げ消すサット:12,100円) / その他費用(タウンプレミアムクラブ:1,650円)",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_0000000510000000001967730001": {
   "id": "CHINTAI_0000000510000000001967730001",
@@ -1581,22 +1942,30 @@
   "floor": 11,
   "year": 1972,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 130000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1972 - ask for the survey",
-   "Details not checked yet"
+   "Asbestos risk: built 1972 - ask for the survey"
   ],
   "plus": [
+   "Elevator",
+   "Sunny side",
    "1 min to station",
    "No key money"
   ],
-  "score": 75.1,
+  "score": 83.1,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "南",
+  "fixed_term": false,
+  "conditions": "家賃保証会社利用必須 保証会社加入要(初回月額総額50%、月次月額総額2%)。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_0000000150000000006604140003": {
   "id": "CHINTAI_0000000150000000006604140003",
@@ -1618,21 +1987,29 @@
   "floor": 2,
   "year": 1969,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 110000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1969 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1969 - ask for the survey"
   ],
   "plus": [
+   "Sunny side",
    "No key money"
   ],
-  "score": 72.7,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 80.7,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "南",
+  "fixed_term": false,
+  "conditions": "家賃保証会社利用必須 / 独身可 保証委託料（賃料総額に対し、初回額50％、月額2％）。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_0000000440000000007631130006": {
   "id": "CHINTAI_0000000440000000007631130006",
@@ -1654,21 +2031,29 @@
   "floor": 1,
   "year": 1999,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 125000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1999 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1999 - ask for the survey"
   ],
   "plus": [
+   "Sunny side",
    "2 min to station"
   ],
-  "score": 67.6,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 75.6,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "南",
+  "fixed_term": false,
+  "conditions": "家賃保証会社利用必須 / 独身可 保証会社加入要(初回保証料賃料の50%、月次保証料2%)。",
+  "extras_text": "その他費用(月額損害保険料等:980円)",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_0000000150000000000412610001": {
   "id": "CHINTAI_0000000150000000000412610001",
@@ -1690,21 +2075,31 @@
   "floor": 5,
   "year": 1971,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 120000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1971 - ask for the survey",
-   "Details not checked yet"
+   "Asbestos risk: built 1971 - ask for the survey"
   ],
   "plus": [
+   "Elevator",
+   "Foreigners accepted",
+   "Sunny side",
    "No key money"
   ],
-  "score": 72.4,
+  "score": 90.4,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "南東",
+  "fixed_term": false,
+  "conditions": "友人同士可 / ルームシェア可 / 家賃保証会社利用必須 / 外国人可 / 留学生可 / 子供可 保証会社加入要(初回月額総額50%、月次月額総額2%)。",
+  "extras_text": "その他費用(月額損害保険料等:1,150円)",
+  "extras": 0,
+  "detail_ok": true,
+  "foreign_ok": true
  },
  "CHINTAI_0000000730000000001308720004": {
   "id": "CHINTAI_0000000730000000001308720004",
@@ -1726,20 +2121,27 @@
   "floor": 1,
   "year": 2017,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 130000,
   "kill": [],
   "warn": [
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting"
   ],
   "plus": [
    "No key money"
   ],
   "score": 62.1,
-  "verdict": "match",
-  "kachidoki": false
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "北東",
+  "fixed_term": false,
+  "conditions": "保証人不要 / 家賃保証会社利用必須 / 独身可 保証委託料（賃料総額に対し、初回額50％、月額2％）。",
+  "extras_text": "その他費用(月額損害保険料等:980円)",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010106081894340008157290001": {
   "id": "CHINTAI_C010106081894340008157290001",
@@ -1761,19 +2163,26 @@
   "floor": 2,
   "year": 1995,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 123000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1995 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1995 - ask for the survey"
   ],
   "plus": [],
-  "score": 64.8,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 65.8,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "西",
+  "fixed_term": false,
+  "conditions": "二人入居可 / 保証人不要 角地（なし） 遠方からのお引越しや、法人契約・オンライン相談・内見も柔軟に承ります!申込～ご契約まで、公式LINE＆オンラインですべて完結!初期費用はカード決済・分割支払いにも対応!お気軽にお問合せください!",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010106081894340008150740001": {
   "id": "CHINTAI_C010106081894340008150740001",
@@ -1795,21 +2204,29 @@
   "floor": 3,
   "year": 1978,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 105000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1978 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1978 - ask for the survey"
   ],
   "plus": [
+   "Sunny side",
    "4 min to station"
   ],
-  "score": 73.6,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 81.6,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "南",
+  "fixed_term": false,
+  "conditions": "二人入居可 / 保証人不要 角地（なし） 鍵交換代27500円 コンシェルジュ241000円(月額) 遠方からのお引越しや、法人契約・オンライン相談・内見も柔軟に承ります!申込～ご契約まで、公式LINE＆オンラインですべて完結!初期費用はカード決済・分割支払いにも対応!お気軽にお問合せください!",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_0000000630000000000953040004": {
   "id": "CHINTAI_0000000630000000000953040004",
@@ -1831,21 +2248,28 @@
   "floor": 1,
   "year": 1989,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 104000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1989 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1989 - ask for the survey"
   ],
   "plus": [
    "No key money"
   ],
   "score": 73.5,
-  "verdict": "match",
-  "kachidoki": false
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "北西",
+  "fixed_term": false,
+  "conditions": "友人同士可 / ルームシェア可 / 家賃保証会社利用必須 / 子供可 / 独身可 仲介手数料家賃の55%。礼金なし。駐輪場無料。専用庭付き。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_0000000630000000000953040000": {
   "id": "CHINTAI_0000000630000000000953040000",
@@ -1867,21 +2291,29 @@
   "floor": 1,
   "year": 1989,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 114000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1989 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1989 - ask for the survey"
   ],
   "plus": [
+   "Sunny side",
    "No key money"
   ],
-  "score": 69.5,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 77.5,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "南",
+  "fixed_term": false,
+  "conditions": "家賃保証会社利用必須 閑静な住宅街。仲介手数料家賃の55%。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010086800000004651078940001": {
   "id": "CHINTAI_C010086800000004651078940001",
@@ -1903,21 +2335,29 @@
   "floor": 2,
   "year": 1984,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 119000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1984 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1984 - ask for the survey"
   ],
   "plus": [
+   "Sunny side",
    "No key money"
   ],
-  "score": 69.5,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 74.5,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "南西",
+  "fixed_term": false,
+  "conditions": "保証人不要 お部屋探しはタウンハウジングへ！",
+  "extras_text": "その他費用(鍵交換:22,000円)",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010086800000004651064510001": {
   "id": "CHINTAI_C010086800000004651064510001",
@@ -1939,22 +2379,29 @@
   "floor": 6,
   "year": 1978,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 100000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1978 - ask for the survey",
-   "Details not checked yet"
+   "Asbestos risk: built 1978 - ask for the survey"
   ],
   "plus": [
+   "Elevator",
    "3 min to station",
    "No key money"
   ],
   "score": 80.8,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "",
+  "fixed_term": false,
+  "conditions": "二人入居可 / 保証人不要 ※1年以内で解約時、賃料1か月分の違約金有。※法人契約の場合、礼金1か月分の積み増し有。",
+  "extras_text": "その他費用(鍵交換:30,800円) / その他費用(ムシ駆除サービス:16,500円) / その他費用(消火剤:12,100円) / その他費用(抗菌施工:16,500円)",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010094380000013581546060001": {
   "id": "CHINTAI_C010094380000013581546060001",
@@ -1976,21 +2423,28 @@
   "floor": 2,
   "year": 1974,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 115000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1974 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1974 - ask for the survey"
   ],
   "plus": [
    "Near 西日暮里 station"
   ],
   "score": 74.0,
-  "verdict": "match",
-  "kachidoki": false
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "",
+  "fixed_term": false,
+  "conditions": "保証人不要 / 独身可 初期費用のクレジット払いご相談可能ですので、ご要望の方はお気軽にお問い合わせください！※短期解約違約金あり",
+  "extras_text": "その他費用(鍵交換:27,500円) / その他費用(安心入居サポート:1,210円) / その他費用(水道代:1,600円)",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010086960000005141762730001": {
   "id": "CHINTAI_C010086960000005141762730001",
@@ -2012,21 +2466,30 @@
   "floor": 7,
   "year": 1989,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 120000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1989 - ask for the survey",
-   "Details not checked yet"
+   "Asbestos risk: built 1989 - ask for the survey"
   ],
   "plus": [
+   "Elevator",
+   "Foreigners accepted",
    "3 min to station"
   ],
-  "score": 70.4,
+  "score": 82.4,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "北東",
+  "fixed_term": false,
+  "conditions": "保証人不要 / 外国人可 一部費用クレジット決済可能！詳しくは、お問い合わせくださいませ。",
+  "extras_text": "その他費用(鍵交換:27,500円) / その他費用(室内清掃費用:64,100円) / その他費用(Support Club会費:19,800円)",
+  "extras": 0,
+  "detail_ok": true,
+  "foreign_ok": true
  },
  "CHINTAI_C010094240661720005528780001": {
   "id": "CHINTAI_C010094240661720005528780001",
@@ -2048,18 +2511,27 @@
   "floor": 1,
   "year": 2014,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 119000,
   "kill": [],
   "warn": [
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting"
   ],
-  "plus": [],
-  "score": 69.5,
-  "verdict": "match",
-  "kachidoki": false
+  "plus": [
+   "Sunny side"
+  ],
+  "score": 75.5,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "南東",
+  "fixed_term": false,
+  "conditions": "家賃保証会社利用必須 角地（なし） 更新事務手数料22000円 鍵セット（契約時）3300円 クリーニング費用（契約時）60000円 町内会費200円(月額) サポート代1980円(月額) 2027年1月12日以降の入居申込分より、契約時保証委託料は賃料総額の80％、月額保証委託料は賃料総額の2.5％又は5.5％（ペット可物件は3％）",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_0000006530000000000876440003": {
   "id": "CHINTAI_0000006530000000000876440003",
@@ -2081,19 +2553,26 @@
   "floor": 5,
   "year": 1995,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 115000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1995 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1995 - ask for the survey"
   ],
   "plus": [],
   "score": 68.4,
-  "verdict": "match",
-  "kachidoki": false
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "北",
+  "fixed_term": false,
+  "conditions": "家賃保証会社利用必須 保証委託料（賃料総額に対し、初回額50％、月額2％）。",
+  "extras_text": "その他費用(月額損害保険料等:1,150円)",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010086980000005035774280001": {
   "id": "CHINTAI_C010086980000005035774280001",
@@ -2115,19 +2594,28 @@
   "floor": 3,
   "year": 1973,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 120000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1973 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1973 - ask for the survey"
   ],
-  "plus": [],
-  "score": 69.1,
-  "verdict": "match",
-  "kachidoki": false
+  "plus": [
+   "Sunny side"
+  ],
+  "score": 74.1,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "南西",
+  "fixed_term": false,
+  "conditions": "二人入居可 / 保証人不要 / 独身可 周辺環境も詳しくご案内いたします！豊富な物件情報で楽しいお部屋探しをするならタウンハウジング秋葉原店へ！",
+  "extras_text": "その他費用(鍵交換:27,500円) / その他費用(事務手数料:16,500円) / その他費用(抗菌消臭代:17,600円)",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010086800000004651061160001": {
   "id": "CHINTAI_C010086800000004651061160001",
@@ -2149,21 +2637,29 @@
   "floor": 2,
   "year": 1984,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 120000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1984 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1984 - ask for the survey"
   ],
   "plus": [
+   "Sunny side",
    "5 min to station"
   ],
-  "score": 69.1,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 74.1,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "南西",
+  "fixed_term": false,
+  "conditions": "二人入居可 / 保証人不要 / 独身可 お部屋探しはタウンハウジングへ！短期解約違約金あり。",
+  "extras_text": "その他費用(鍵交換:33,000円) / その他費用(室内清掃費用:67,980円) / その他費用(24時間安心サポート:16,500円)",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010094350000013592344210001": {
   "id": "CHINTAI_C010094350000013592344210001",
@@ -2185,21 +2681,29 @@
   "floor": 2,
   "year": 1984,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 119000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1984 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1984 - ask for the survey"
   ],
   "plus": [
+   "Sunny side",
    "5 min to station"
   ],
-  "score": 69.5,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 74.5,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "南西",
+  "fixed_term": false,
+  "conditions": "二人入居可 / 保証人不要 / 独身可 初期費用クレジット決済可（一部）/IT重説対応/オンライン相談・内見可/短期解約違約金あり",
+  "extras_text": "その他費用(鍵交換費用:33,000円) / その他費用(24時間サポート:16,500円)",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_0000006670000000002074940004": {
   "id": "CHINTAI_0000006670000000002074940004",
@@ -2221,21 +2725,29 @@
   "floor": 2,
   "year": 1984,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 119000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1984 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1984 - ask for the survey"
   ],
   "plus": [
+   "Sunny side",
    "5 min to station"
   ],
-  "score": 69.5,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 77.5,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "南",
+  "fixed_term": false,
+  "conditions": "家賃保証会社利用必須 保証会社加入要(月額総支払額の50%、13,000円/年)。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010100031111610075632710001": {
   "id": "CHINTAI_C010100031111610075632710001",
@@ -2257,21 +2769,28 @@
   "floor": 3,
   "year": 1982,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 100000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1982 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1982 - ask for the survey"
   ],
   "plus": [
    "1 min to station"
   ],
   "score": 80.3,
-  "verdict": "match",
-  "kachidoki": false
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "",
+  "fixed_term": false,
+  "conditions": "二人入居可 / 保証人不要 角地（なし） クレジット・電子マネー決済可能です。 ネット上で他にも気になるお部屋がございましたら、当社でまとめてご案内可能です。 都営三田線千石駅周辺への引っ越しをお考えなら「小宮ビル」。歩いて156mの場所に、まいばすけっと 白山5丁目店があります。管理会社が定期的に巡回しています。文京区は住環境が充実しており、利便性の高い暮らしをするならこのエリアです。当社は地域に密着し、多種多様な賃貸情報を取り扱っているので、ぜひご連絡下さい。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010086800000004651057780001": {
   "id": "CHINTAI_C010086800000004651057780001",
@@ -2293,19 +2812,28 @@
   "floor": 2,
   "year": 1978,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 125000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1978 - ask for the survey",
-   "Details not checked yet"
+   "Asbestos risk: built 1978 - ask for the survey"
   ],
-  "plus": [],
-  "score": 62.0,
+  "plus": [
+   "Elevator",
+   "Sunny side"
+  ],
+  "score": 67.0,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "南西",
+  "fixed_term": false,
+  "conditions": "ペット相談可（飼育の場合：敷金1ヶ月増） / 二人入居可 / 保証人不要 / 独身可 お部屋探しはタウンハウジングへ！",
+  "extras_text": "敷金積み増し(ペット飼育:1ヶ月)",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_0000006530000000002458720000": {
   "id": "CHINTAI_0000006530000000002458720000",
@@ -2327,19 +2855,28 @@
   "floor": 2,
   "year": 1978,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 125000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1978 - ask for the survey",
-   "Details not checked yet"
+   "Asbestos risk: built 1978 - ask for the survey"
   ],
-  "plus": [],
-  "score": 62.0,
+  "plus": [
+   "Elevator",
+   "Sunny side"
+  ],
+  "score": 68.0,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "南東",
+  "fixed_term": false,
+  "conditions": "ペット相談可（飼育の場合：敷金1ヶ月増） / 家賃保証会社利用必須 / 独身可 保証会社加入要(月額総支払額の50%＋1,000円/月)。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010086990000005115328120001": {
   "id": "CHINTAI_C010086990000005115328120001",
@@ -2361,21 +2898,28 @@
   "floor": 5,
   "year": 1982,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 130000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1982 - ask for the survey",
-   "Details not checked yet"
+   "Asbestos risk: built 1982 - ask for the survey"
   ],
   "plus": [
+   "Elevator",
    "No key money"
   ],
   "score": 66.9,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "北西",
+  "fixed_term": false,
+  "conditions": "二人入居可 / 保証人不要 / 独身可 初期費用のクレジット払いご相談可能ですので、ご要望の方はお気軽にお問い合わせください！※短期解約違約金あり",
+  "extras_text": "その他費用(鍵交換:17,600円) / その他費用(24時間サポート（初回）:1,000円) / その他費用(サポート:500円) / その他費用(保険料:900円)",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010087020000005072088170001": {
   "id": "CHINTAI_C010087020000005072088170001",
@@ -2397,18 +2941,27 @@
   "floor": 1,
   "year": 2014,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 119000,
   "kill": [],
   "warn": [
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting"
   ],
-  "plus": [],
-  "score": 69.5,
-  "verdict": "match",
-  "kachidoki": false
+  "plus": [
+   "Sunny side"
+  ],
+  "score": 75.5,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "南東",
+  "fixed_term": false,
+  "conditions": "二人入居可 / 保証人不要 クリーニング費用:60000円 町内会費:200円 更新事務手数料 22，000円 ruumサポート(税込1，980円)が必要です。契約時に鍵セット費3，300円(税込)が必要となります。貸主インボイス登録あり。2027年1月12日以降の入居申込分より、契約時保証委託料は賃料総額の80％、月額保証委託料は賃料総額の2.5％又は5.5％（ペット可物件は3％）",
+  "extras_text": "その他費用(鍵セット料:3,300円) / その他費用(24時間サポート:330円) / その他費用(収納手数料:170円)",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010086800000004651079430001": {
   "id": "CHINTAI_C010086800000004651079430001",
@@ -2430,21 +2983,28 @@
   "floor": 11,
   "year": 1984,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 128000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1984 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1984 - ask for the survey"
   ],
   "plus": [
    "1 min to station"
   ],
   "score": 70.0,
-  "verdict": "match",
-  "kachidoki": false
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "",
+  "fixed_term": false,
+  "conditions": "保証人不要 お部屋探しはタウンハウジングへ！",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_0000000940000000007488520021": {
   "id": "CHINTAI_0000000940000000007488520021",
@@ -2466,21 +3026,31 @@
   "floor": 2,
   "year": 1962,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 130000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1962 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1962 - ask for the survey"
   ],
   "plus": [
+   "Foreigners accepted",
+   "Sunny side",
    "No key money"
   ],
-  "score": 75.6,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 95.6,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "南",
+  "fixed_term": false,
+  "conditions": "ペット相談可（飼育の場合：敷金1ヶ月増） / 家賃保証会社利用必須 / 外国人可 / 留学生可 保証会社加入要(初回、月額総支払額の50%)。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true,
+  "foreign_ok": true
  },
  "CHINTAI_C010086960000005140124230001": {
   "id": "CHINTAI_C010086960000005140124230001",
@@ -2502,18 +3072,25 @@
   "floor": 1,
   "year": 2021,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 120000,
   "kill": [],
   "warn": [
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting"
   ],
   "plus": [],
   "score": 64.6,
-  "verdict": "match",
-  "kachidoki": false
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "北西",
+  "fixed_term": false,
+  "conditions": "二人入居可 / 保証人不要 / 独身可 一部費用クレジット決済可能！詳しくは、お問い合わせくださいませ。",
+  "extras_text": "その他費用(鍵交換:27,500円) / その他費用(24時間サポート:1,210円)",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010105141973390043907710001": {
   "id": "CHINTAI_C010105141973390043907710001",
@@ -2535,18 +3112,25 @@
   "floor": 1,
   "year": 2021,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 120000,
   "kill": [],
   "warn": [
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting"
   ],
   "plus": [],
   "score": 64.6,
-  "verdict": "match",
-  "kachidoki": false
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "北西",
+  "fixed_term": false,
+  "conditions": "二人入居可 / 保証人不要 角地（なし） 鍵交換代27500円 安心入居サポート1210円(月額) 初期費用のクレジットカード決済希望の方はご相談ください。遠方の方やご来店が難しい方はオンラインでのご案内が可能です。家賃や初期費用など、その他ご希望がございましたら交渉はお任せください。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_0000000200000000001487860001": {
   "id": "CHINTAI_0000000200000000001487860001",
@@ -2568,18 +3152,27 @@
   "floor": 2,
   "year": 2008,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 127000,
   "kill": [],
-  "warn": [
-   "Details not checked yet"
+  "warn": [],
+  "plus": [
+   "Elevator",
+   "Foreigners accepted"
   ],
-  "plus": [],
-  "score": 67.8,
+  "score": 79.8,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "北西",
+  "fixed_term": false,
+  "conditions": "ペット相談可（飼育の場合：礼金1ヶ月増） / 家賃保証会社利用必須 / 外国人可 / 独身可 清掃費実費。分譲賃貸マンション。24時間ゴミ出し可。",
+  "extras_text": "その他費用(月額損害保険料等:1,150円)",
+  "extras": 0,
+  "detail_ok": true,
+  "foreign_ok": true
  },
  "CHINTAI_C010086970000005091967350001": {
   "id": "CHINTAI_C010086970000005091967350001",
@@ -2601,22 +3194,31 @@
   "floor": 4,
   "year": 1973,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 115000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1973 - ask for the survey",
-   "Details not checked yet"
+   "Asbestos risk: built 1973 - ask for the survey"
   ],
   "plus": [
+   "Elevator",
+   "Foreigners accepted",
    "4 min to station",
    "No key money"
   ],
-  "score": 70.7,
+  "score": 82.7,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "北東",
+  "fixed_term": false,
+  "conditions": "二人入居可 / 保証人不要 / 外国人可 / 独身可 初期費用クレジット決済可（一部）/IT重説対応/オンライン相談・内見可",
+  "extras_text": "その他費用(鍵交換:27,500円) / その他費用(除菌消臭料:17,600円) / その他費用(事務手数料:16,500円)",
+  "extras": 0,
+  "detail_ok": true,
+  "foreign_ok": true
  },
  "CHINTAI_C010086960000005141709700001": {
   "id": "CHINTAI_C010086960000005141709700001",
@@ -2638,20 +3240,27 @@
   "floor": 3,
   "year": 2022,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 130000,
   "kill": [],
   "warn": [
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting"
   ],
   "plus": [
    "No key money"
   ],
   "score": 64.6,
-  "verdict": "match",
-  "kachidoki": false
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "",
+  "fixed_term": false,
+  "conditions": "ペット相談可（飼育の場合：敷金1ヶ月増） / 二人入居可 / 保証人不要 / 独身可 一部費用クレジット決済可能！詳しくは、お問い合わせくださいませ。",
+  "extras_text": "敷金積み増し(ペット飼育:1ヶ月) / その他費用(鍵交換:41,800円) / その他費用(町内会費（２年一括）:9,600円) / その他費用(安心サポート:1,650円)",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010086960000005141709710001": {
   "id": "CHINTAI_C010086960000005141709710001",
@@ -2673,20 +3282,27 @@
   "floor": 3,
   "year": 2022,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 130000,
   "kill": [],
   "warn": [
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting"
   ],
   "plus": [
    "No key money"
   ],
   "score": 64.6,
-  "verdict": "match",
-  "kachidoki": false
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "",
+  "fixed_term": false,
+  "conditions": "ペット相談可（飼育の場合：敷金1ヶ月増） / 二人入居可 / 保証人不要 / 独身可 一部費用クレジット決済可能！詳しくは、お問い合わせくださいませ。",
+  "extras_text": "敷金積み増し(ペット飼育:1ヶ月) / その他費用(鍵交換:41,800円) / その他費用(町内会費（２年一括）:9,600円) / その他費用(安心サポート:1,650円)",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010106081894340008154020001": {
   "id": "CHINTAI_C010106081894340008154020001",
@@ -2708,21 +3324,28 @@
   "floor": 7,
   "year": 1979,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 100000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1979 - ask for the survey",
-   "Details not checked yet"
+   "Asbestos risk: built 1979 - ask for the survey"
   ],
   "plus": [
+   "Elevator",
    "3 min to station"
   ],
-  "score": 78.9,
+  "score": 80.9,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "東",
+  "fixed_term": false,
+  "conditions": "家賃保証会社利用必須 / 事務所可 ※事務所として契約される場合の仲介手数料はアイコン表示と異なる場合がございますので詳しくは物件お取り扱い不動産会社にお問合せください。 角地（なし） 鍵交換代33000円 遠方からのお引越しや、法人契約・オンライン相談・内見も柔軟に承ります!申込～ご契約まで、公式LINE＆オンラインですべて完結!初期費用はカード決済・分割支払いにも対応!お気軽にお問合せください!",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010094240661720005504700001": {
   "id": "CHINTAI_C010094240661720005504700001",
@@ -2744,18 +3367,25 @@
   "floor": 1,
   "year": 2021,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 120000,
   "kill": [],
   "warn": [
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting"
   ],
   "plus": [],
   "score": 65.6,
-  "verdict": "match",
-  "kachidoki": false
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "北西",
+  "fixed_term": false,
+  "conditions": "二人入居可 / 家賃保証会社利用必須 角地（なし） 鍵交換代27500円 安心入居サポート1210円(月額) 歩いて285mの場所に、まいばすけっと 台東千束店があります。セキュリティ面は、オートロック・TVインターホンなど充実しているので、防犯対策もばっちりです。室内設備は洗面化粧台・浴室乾燥機などが揃っており、とても充実しています。新生活のスタートにはお部屋探しが大切。当社は台東区やつくばエクスプレス浅草付近で探しているあなたを全力でサポートします。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010094550872540002173420001": {
   "id": "CHINTAI_C010094550872540002173420001",
@@ -2777,19 +3407,28 @@
   "floor": 5,
   "year": 1994,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 125000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1994 - ask for the survey",
-   "Details not checked yet"
+   "Asbestos risk: built 1994 - ask for the survey"
   ],
-  "plus": [],
-  "score": 59.9,
+  "plus": [
+   "Elevator",
+   "Sunny side"
+  ],
+  "score": 67.9,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "南",
+  "fixed_term": false,
+  "conditions": "二人入居可 / 保証人不要 角地（なし） 鍵交換代22000円 ▼ご予約・ご相談等は、公式ライン(無料通話有)でのご連絡可▼お家賃・初期費用や審査などの交渉等は当然頑張らせて頂きますが、その他ご要望等ございましたら何なりとお申し付け下さいませ▼他社様の物件も含め一都三県エリア関係なくまとめてご紹介等も可能になります▼事業用不動産（店舗・事務所etc..）や法人契約もご対応可能になります▼現地集合現地解散Ok◎▼",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C030010610000000000013420001": {
   "id": "CHINTAI_C030010610000000000013420001",
@@ -2811,19 +3450,26 @@
   "floor": 3,
   "year": 1970,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 95000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1970 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1970 - ask for the survey"
   ],
   "plus": [],
   "score": 69.6,
-  "verdict": "match",
-  "kachidoki": false
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "",
+  "fixed_term": false,
+  "conditions": "保証人不要 ◆付帯は税込価格表示です◆「鍵交換費」や「保険料」などは標準価格です。使用する鍵やプランによって変動いたします◆契約条件によって「見守りサービス」の加入が必要となる場合があります。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C030010610000000000000080003": {
   "id": "CHINTAI_C030010610000000000000080003",
@@ -2845,19 +3491,27 @@
   "floor": 6,
   "year": 1979,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 76000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1979 - ask for the survey",
-   "Details not checked yet"
+   "Asbestos risk: built 1979 - ask for the survey"
   ],
-  "plus": [],
+  "plus": [
+   "Elevator"
+  ],
   "score": 72.8,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "",
+  "fixed_term": false,
+  "conditions": "保証人不要 / 独身可 当店は物件のオーナー様と直接取引をしている地域密着型不動産会社です！お部屋探しならエイブルネットワーク浅草店へお気軽にお問合わせください♪",
+  "extras_text": "その他費用(鍵交換代:24,200円)※一時金 / その他費用(入居サポートパック:36,300円)※一時金",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010076610054390004407120001": {
   "id": "CHINTAI_C010076610054390004407120001",
@@ -2879,21 +3533,29 @@
   "floor": 2,
   "year": 1978,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 90000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1978 - ask for the survey",
-   "Details not checked yet"
+   "Asbestos risk: built 1978 - ask for the survey"
   ],
   "plus": [
+   "Elevator",
+   "Sunny side",
    "5 min to station"
   ],
-  "score": 76.0,
+  "score": 81.0,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "南西",
+  "fixed_term": false,
+  "conditions": "二人入居可 / 保証人不要 角地（なし） 鍵交換代20000円",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010076610054390004405710001": {
   "id": "CHINTAI_C010076610054390004405710001",
@@ -2915,19 +3577,27 @@
   "floor": 4,
   "year": 1974,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 93000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1974 - ask for the survey",
-   "Details not checked yet"
+   "Asbestos risk: built 1974 - ask for the survey"
   ],
-  "plus": [],
+  "plus": [
+   "Elevator"
+  ],
   "score": 74.2,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "北西",
+  "fixed_term": false,
+  "conditions": "二人入居可 / 家賃保証会社利用必須 / 子供可 角地（なし）",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010090870000004532020390001": {
   "id": "CHINTAI_C010090870000004532020390001",
@@ -2949,21 +3619,29 @@
   "floor": 3,
   "year": 1970,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 125000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1970 - ask for the survey",
-   "Details not checked yet"
+   "Asbestos risk: built 1970 - ask for the survey"
   ],
   "plus": [
+   "Elevator",
+   "Sunny side",
    "4 min to station"
   ],
-  "score": 65.1,
+  "score": 73.1,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "南",
+  "fixed_term": false,
+  "conditions": "二人入居可 / 保証人不要 ★お部屋探しはタウンハウジングへ★創業46年の信頼と、首都圏直営139店舗のネットワークで、お客様のご要望にお応えします",
+  "extras_text": "その他費用(鍵交換:10,000円) / その他費用(消毒施工費用:16,500円) / その他費用(２４時間安心サポート:14,300円) / その他費用(事務手数料:11,000円)",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010106081894340008111940001": {
   "id": "CHINTAI_C010106081894340008111940001",
@@ -2985,21 +3663,29 @@
   "floor": 2,
   "year": 1978,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 124000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1978 - ask for the survey",
-   "Details not checked yet"
+   "Asbestos risk: built 1978 - ask for the survey"
   ],
   "plus": [
+   "Elevator",
+   "Sunny side",
    "5 min to station"
   ],
-  "score": 69.9,
+  "score": 77.9,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "南",
+  "fixed_term": false,
+  "conditions": "保証人不要 角地（なし） ロイヤルライフサポート加入費16500円 除菌消臭施工費用22000円 鍵交換代20900円 遠方からのお引越しや、法人契約・オンライン相談・内見も柔軟に承ります!申込～ご契約まで、公式LINE＆オンラインですべて完結!初期費用はカード決済・分割支払いにも対応!お気軽にお問合せください!",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_0000006520000000000602220002": {
   "id": "CHINTAI_0000006520000000000602220002",
@@ -3021,22 +3707,29 @@
   "floor": 1,
   "year": 1964,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 98000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1964 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1964 - ask for the survey"
   ],
   "plus": [
    "3 min to station",
    "No key money"
   ],
-  "score": 78.3,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 80.3,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "東",
+  "fixed_term": false,
+  "conditions": "保証会社加入要(初回月額総額50%、月次月額総額2%)。",
+  "extras_text": "その他費用(月額損害保険料等:980円)",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010086950403220005517960001": {
   "id": "CHINTAI_C010086950403220005517960001",
@@ -3058,21 +3751,28 @@
   "floor": 4,
   "year": 1971,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 56000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1971 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1971 - ask for the survey"
   ],
   "plus": [
    "Near 蒲田 station"
   ],
-  "score": 64.5,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 66.5,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "東",
+  "fixed_term": false,
+  "conditions": "保証人不要 角地（なし） グランドコンフォートクラブ44000円 鍵交換代33000円 定期借家契約２年（再契約型） 大手法人の場合普通借家契約可 短期違約金有",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_0000000630000000007461380001": {
   "id": "CHINTAI_0000000630000000007461380001",
@@ -3094,23 +3794,32 @@
   "floor": 3,
   "year": 1979,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 100000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1979 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1979 - ask for the survey"
   ],
   "plus": [
+   "Foreigners accepted",
    "Near 巣鴨 station",
    "3 min to station",
    "No key money"
   ],
-  "score": 72.6,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 84.6,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "北西",
+  "fixed_term": false,
+  "conditions": "保証人不要 / 家賃保証会社利用必須 / 外国人可 / 留学生可 / シニア相談可 / 独身可 保証会社加入要(初回保証料賃料の50%、月次保証料2%)。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true,
+  "foreign_ok": true
  },
  "CHINTAI_C010087020000005072088320001": {
   "id": "CHINTAI_C010087020000005072088320001",
@@ -3132,22 +3841,30 @@
   "floor": 3,
   "year": 1973,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 129000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1973 - ask for the survey",
-   "Details not checked yet"
+   "Asbestos risk: built 1973 - ask for the survey"
   ],
   "plus": [
+   "Elevator",
+   "Sunny side",
    "Near 駒込 station",
    "No key money"
   ],
-  "score": 59.3,
+  "score": 67.3,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "南",
+  "fixed_term": false,
+  "conditions": "保証人不要 お部屋探しはタウンハウジングへ！",
+  "extras_text": "その他費用(鍵交換:35,200円) / その他費用(入居者サポート:1,100円)",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010086800000004651082700001": {
   "id": "CHINTAI_C010086800000004651082700001",
@@ -3169,22 +3886,29 @@
   "floor": 6,
   "year": 1990,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 128000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1990 - ask for the survey",
-   "Details not checked yet"
+   "Asbestos risk: built 1990 - ask for the survey"
   ],
   "plus": [
+   "Elevator",
    "Near 大塚 station",
    "No key money"
   ],
-  "score": 56.4,
+  "score": 58.4,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "東",
+  "fixed_term": false,
+  "conditions": "二人入居可 / 保証人不要 お部屋探しはタウンハウジングへ！短期解約違約金あり。",
+  "extras_text": "その他費用(鍵交換:30,800円) / その他費用(室内清掃費用:110,000円) / その他費用(消火剤代:7,480円) / その他費用(害虫防除施工費:33,000円) / その他費用(保証委託料:864円)",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_0000000630000000005397660013": {
   "id": "CHINTAI_0000000630000000005397660013",
@@ -3206,22 +3930,29 @@
   "floor": 4,
   "year": 1973,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 130000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1973 - ask for the survey",
-   "Details not checked yet"
+   "Asbestos risk: built 1973 - ask for the survey"
   ],
   "plus": [
+   "Elevator",
    "Near 巣鴨 station",
    "3 min to station"
   ],
   "score": 62.5,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "北西",
+  "fixed_term": false,
+  "conditions": "友人同士可 / ルームシェア可 / シニア相談可 / 独身可 / 事務所可 ※事務所として契約される場合の仲介手数料はアイコン表示と異なる場合がございますので詳しくは物件お取り扱い不動産会社にお問合せください。 エレベーターあり。角部屋。2面採光。仲介手数料家賃の55%。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_0000000020000000001754180008": {
   "id": "CHINTAI_0000000020000000001754180008",
@@ -3243,21 +3974,28 @@
   "floor": 3,
   "year": 1987,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 122000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1987 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1987 - ask for the survey"
   ],
   "plus": [
    "Near 赤羽 station"
   ],
-  "score": 56.1,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 58.1,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "東",
+  "fixed_term": false,
+  "conditions": "家賃保証会社利用必須 保証会社加入要(初回月額総額50%、月次月額総額2%)。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_0000006560000000005279720001": {
   "id": "CHINTAI_0000006560000000005279720001",
@@ -3279,21 +4017,29 @@
   "floor": 2,
   "year": 1963,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 80000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1963 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1963 - ask for the survey"
   ],
   "plus": [
+   "Sunny side",
    "Near 王子 station"
   ],
-  "score": 70.0,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 78.0,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "南",
+  "fixed_term": false,
+  "conditions": "ルームシェア可 / 家賃保証会社利用必須 保証委託料（賃料総額に対し、初回額50％、月額2％）。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_0000006560000000008342000004": {
   "id": "CHINTAI_0000006560000000008342000004",
@@ -3315,22 +4061,29 @@
   "floor": 2,
   "year": 1982,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 78000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1982 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1982 - ask for the survey"
   ],
   "plus": [
    "Near 王子 station",
    "No key money"
   ],
   "score": 68.4,
-  "verdict": "match",
-  "kachidoki": false
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "北",
+  "fixed_term": false,
+  "conditions": "家賃保証会社利用必須 保証委託料（賃料総額に対し、初回額50％、月額2％）。",
+  "extras_text": "その他費用(月額損害保険料等:980円)",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010087020000005072090530001": {
   "id": "CHINTAI_C010087020000005072090530001",
@@ -3352,22 +4105,29 @@
   "floor": 4,
   "year": 1998,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 106000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1998 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1998 - ask for the survey"
   ],
   "plus": [
    "Near 王子 station",
    "5 min to station"
   ],
   "score": 65.2,
-  "verdict": "match",
-  "kachidoki": false
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "",
+  "fixed_term": false,
+  "conditions": "ペット相談可（飼育の場合：敷金1ヶ月増） / 二人入居可 / ルームシェア可 / 保証人不要 豊島区・文京区・板橋区・北区でのお部屋探しはタウンハウジングにお任せください。",
+  "extras_text": "敷金積み増し(ペット飼育:1ヶ月) / その他費用(鍵交換:22,000円) / その他費用(２４Ｈ安心サポート:19,800円)",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010086950403220005537860001": {
   "id": "CHINTAI_C010086950403220005537860001",
@@ -3389,22 +4149,29 @@
   "floor": 4,
   "year": 1998,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 106000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1998 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1998 - ask for the survey"
   ],
   "plus": [
    "Near 王子 station",
    "5 min to station"
   ],
   "score": 65.2,
-  "verdict": "match",
-  "kachidoki": false
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "",
+  "fixed_term": false,
+  "conditions": "ペット相談可 / 二人入居可 / 家賃保証会社利用必須 角地（なし） ２４Ｈ安心サポート19800円 鍵交換代22000円 ★※２年未満短期解約違約金：新賃料１ヶ月分※更新料１．５ヶ月",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010101971310170005306430001": {
   "id": "CHINTAI_C010101971310170005306430001",
@@ -3426,22 +4193,29 @@
   "floor": 4,
   "year": 1998,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 95000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1998 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1998 - ask for the survey"
   ],
   "plus": [
    "Near 王子 station",
    "5 min to station"
   ],
-  "score": 69.2,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 70.2,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "西",
+  "fixed_term": false,
+  "conditions": "ペット相談可 / 家賃保証会社利用必須 角地（なし） 書類作成費11000円 室内消毒費16500円 ２４時間緊急サポート16500円 鍵交換代22000円 ・ペット相談：敷金２（償却１）礼金２ ・駐輪場（無料）",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010041660000005051933720001": {
   "id": "CHINTAI_C010041660000005051933720001",
@@ -3463,23 +4237,30 @@
   "floor": 5,
   "year": 1977,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 120000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1977 - ask for the survey",
-   "Details not checked yet"
+   "Asbestos risk: built 1977 - ask for the survey"
   ],
   "plus": [
+   "Elevator",
    "Near 日暮里 station",
    "5 min to station",
    "No key money"
   ],
-  "score": 66.0,
+  "score": 68.0,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "東",
+  "fixed_term": false,
+  "conditions": "二人入居可 / 保証人不要 / 子供可 創業47周年、直営139店舗以上のネットワークで最適なマンション・アパートをお探しします！お部屋探しからご契約までオンラインで簡単にご対応できます！タウンハウジングは2024年賃貸仲介件数全国第4位！",
+  "extras_text": "その他費用(すまいサポート:1,100円)",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010094350000013592331530001": {
   "id": "CHINTAI_C010094350000013592331530001",
@@ -3501,23 +4282,30 @@
   "floor": 3,
   "year": 1977,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 127000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1977 - ask for the survey",
-   "Details not checked yet"
+   "Asbestos risk: built 1977 - ask for the survey"
   ],
   "plus": [
+   "Elevator",
    "Near 日暮里 station",
    "5 min to station",
    "No key money"
   ],
-  "score": 62.2,
+  "score": 64.2,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "東",
+  "fixed_term": false,
+  "conditions": "二人入居可 / 保証人不要 / 子供可 / 独身可 初期費用クレジット決済可（一部）/IT重説対応/オンライン相談・内見可/短期解約違約金あり",
+  "extras_text": "その他費用(鍵交換:26,400円) / その他費用(室内清掃費用:49,500円) / その他費用(24時間サポート:1,100円)",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010106081894340008108770001": {
   "id": "CHINTAI_C010106081894340008108770001",
@@ -3539,23 +4327,30 @@
   "floor": 5,
   "year": 1977,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 125000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1977 - ask for the survey",
-   "Details not checked yet"
+   "Asbestos risk: built 1977 - ask for the survey"
   ],
   "plus": [
+   "Elevator",
    "Near 日暮里 station",
    "5 min to station",
    "No key money"
   ],
-  "score": 63.0,
+  "score": 65.0,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "東",
+  "fixed_term": false,
+  "conditions": "二人入居可 / 保証人不要 角地（なし） 鍵交換代26400円 すまいサポート241100円(月額) 遠方からのお引越しや、法人契約・オンライン相談・内見も柔軟に承ります!申込～ご契約まで、公式LINE＆オンラインですべて完結!初期費用はカード決済・分割支払いにも対応!お気軽にお問合せください!",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_0000000610000000001793850003": {
   "id": "CHINTAI_0000000610000000001793850003",
@@ -3577,22 +4372,30 @@
   "floor": 2,
   "year": 1964,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 120000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1964 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1964 - ask for the survey"
   ],
   "plus": [
+   "Sunny side",
    "Near 西日暮里 station",
    "4 min to station"
   ],
-  "score": 62.7,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 67.7,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "南西",
+  "fixed_term": false,
+  "conditions": "保証人不要 / 家賃保証会社利用必須 / 独身可 保証委託料（賃料総額に対し、初回額50％、月額2％）。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_0000000610000000002213050001": {
   "id": "CHINTAI_0000000610000000002213050001",
@@ -3614,22 +4417,29 @@
   "floor": 2,
   "year": 1974,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 90000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1974 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1974 - ask for the survey"
   ],
   "plus": [
    "Near 町屋 station",
    "5 min to station"
   ],
-  "score": 71.7,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 72.7,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "西",
+  "fixed_term": false,
+  "conditions": "保証人不要 / 家賃保証会社利用必須 / シニア相談可 / 子供可 保証委託料（賃料総額に対し、初回額50％、月額2％）。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010086980000005035712160001": {
   "id": "CHINTAI_C010086980000005035712160001",
@@ -3651,21 +4461,29 @@
   "floor": 1,
   "year": 2020,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 129500,
   "kill": [],
   "warn": [
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting"
   ],
   "plus": [
+   "Sunny side",
    "Near 南千住 station",
    "3 min to station"
   ],
-  "score": 60.0,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 68.0,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "南",
+  "fixed_term": false,
+  "conditions": "二人入居可 / 保証人不要 / 独身可 周辺環境も詳しくご案内いたします！豊富な物件情報で楽しいお部屋探しをするならタウンハウジング秋葉原店へ！",
+  "extras_text": "その他費用(鍵交換:16,500円) / その他費用(室内清掃費用:49,500円) / その他費用(ＩＣロック電池（初回）:2,750円)",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010106081894340008095240001": {
   "id": "CHINTAI_C010106081894340008095240001",
@@ -3687,22 +4505,29 @@
   "floor": 5,
   "year": 1991,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 127000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1991 - ask for the survey",
-   "Details not checked yet"
+   "Asbestos risk: built 1991 - ask for the survey"
   ],
   "plus": [
+   "Elevator",
    "Near 町屋 station",
    "5 min to station"
   ],
-  "score": 60.7,
+  "score": 61.7,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "西",
+  "fixed_term": false,
+  "conditions": "保証人不要 角地（なし） 鍵交換代33000円 遠方からのお引越しや、法人契約・オンライン相談・内見も柔軟に承ります!申込～ご契約まで、公式LINE＆オンラインですべて完結!初期費用はカード決済・分割支払いにも対応!お気軽にお問合せください!",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_0000006680000000006098140002": {
   "id": "CHINTAI_0000006680000000006098140002",
@@ -3724,22 +4549,30 @@
   "floor": 2,
   "year": 1966,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 95000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1966 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1966 - ask for the survey"
   ],
   "plus": [
+   "Sunny side",
    "Near 町屋 station",
    "4 min to station"
   ],
-  "score": 72.1,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 80.1,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "南",
+  "fixed_term": false,
+  "conditions": "家賃保証会社利用必須 / 独身可 保証委託料（賃料総額に対し、初回額50％、月額2％）。",
+  "extras_text": "その他費用(月額損害保険料等:1,150円)",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_0000000410000000007272980010": {
   "id": "CHINTAI_0000000410000000007272980010",
@@ -3761,21 +4594,29 @@
   "floor": 3,
   "year": 1988,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 100000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1988 - ask for the survey",
-   "Details not checked yet"
+   "Asbestos risk: built 1988 - ask for the survey"
   ],
   "plus": [
+   "Elevator",
+   "Sunny side",
    "Near 南千住 station"
   ],
-  "score": 64.8,
+  "score": 72.8,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "南",
+  "fixed_term": false,
+  "conditions": "友人同士可 / 家賃保証会社利用必須 保証委託料（賃料総額に対し、初回額50％、月額2％）。",
+  "extras_text": "その他費用(月額損害保険料等:980円)",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_0000006680000000008801150003": {
   "id": "CHINTAI_0000006680000000008801150003",
@@ -3797,22 +4638,31 @@
   "floor": 2,
   "year": 1987,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 85000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1987 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1987 - ask for the survey"
   ],
   "plus": [
+   "Foreigners accepted",
    "Near 町屋 station",
    "No key money"
   ],
-  "score": 70.9,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 83.9,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "西",
+  "fixed_term": false,
+  "conditions": "ペット相談可（飼育の場合：敷金1ヶ月増） / 友人同士可 / ルームシェア可 / 外国人可 / 留学生可 / シニア相談可 / 子供可 保証委託料（賃料総額に対し、初回額50％、月額2％）。",
+  "extras_text": "その他費用(月額損害保険料等:980円)",
+  "extras": 0,
+  "detail_ok": true,
+  "foreign_ok": true
  },
  "CHINTAI_0000000600000000006100790013": {
   "id": "CHINTAI_0000000600000000006100790013",
@@ -3834,21 +4684,28 @@
   "floor": 8,
   "year": 1996,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 120000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1996 - ask for the survey",
-   "Details not checked yet"
+   "Asbestos risk: built 1996 - ask for the survey"
   ],
   "plus": [
+   "Elevator",
    "Near 綾瀬 station"
   ],
-  "score": 62.1,
+  "score": 64.1,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "東",
+  "fixed_term": false,
+  "conditions": "友人同士可 / 保証人不要 / 家賃保証会社利用必須 / 独身可 保証委託料（賃料総額に対し、初回額50％、月額2％）。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_0000000600000000001146380002": {
   "id": "CHINTAI_0000000600000000001146380002",
@@ -3870,21 +4727,30 @@
   "floor": 3,
   "year": 1988,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 113000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1988 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1988 - ask for the survey"
   ],
   "plus": [
+   "Foreigners accepted",
    "Near 亀有 station"
   ],
-  "score": 69.8,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 82.8,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "西",
+  "fixed_term": false,
+  "conditions": "保証人不要 / 家賃保証会社利用必須 / 外国人可 / 留学生可 / シニア相談可 / 子供可 / 独身可 保証委託料（賃料総額に対し、初回額50％、月額2％）。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true,
+  "foreign_ok": true
  },
  "CHINTAI_C010106200000027120320850001": {
   "id": "CHINTAI_C010106200000027120320850001",
@@ -3906,21 +4772,29 @@
   "floor": 3,
   "year": 1988,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 113000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1988 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1988 - ask for the survey"
   ],
   "plus": [
+   "Sunny side",
    "Near 亀有 station"
   ],
-  "score": 69.4,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 74.4,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "南西",
+  "fixed_term": false,
+  "conditions": "二人入居可 その他インターネット上の物件も取り扱い可能です！まとめてご案内可能ですので是非ご利用下さいませ！WEB相談・WEB内見・IT重説に対応。来店不要でご契約まで可能です。",
+  "extras_text": "その他費用(鍵交換:16,500円) / その他費用(メンテナンス料:110,000円)",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_0000004310000000002214960002": {
   "id": "CHINTAI_0000004310000000002214960002",
@@ -3942,20 +4816,27 @@
   "floor": 1,
   "year": 2026,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 129000,
   "kill": [],
   "warn": [
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting"
   ],
   "plus": [
    "Near 西新井 station"
   ],
   "score": 58.7,
-  "verdict": "match",
-  "kachidoki": false
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "北",
+  "fixed_term": false,
+  "conditions": "家賃保証会社利用必須 / 独身可 保証会社加入要(月額総支払額の70%、12,000円/年)。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010094360000013601166180001": {
   "id": "CHINTAI_C010094360000013601166180001",
@@ -3977,22 +4858,30 @@
   "floor": 2,
   "year": 1974,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 98000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1974 - ask for the survey",
-   "Details not checked yet"
+   "Asbestos risk: built 1974 - ask for the survey"
   ],
   "plus": [
+   "Elevator",
+   "Sunny side",
    "Near 亀有 station",
    "5 min to station"
   ],
-  "score": 66.6,
+  "score": 71.6,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "南西",
+  "fixed_term": false,
+  "conditions": "足立区・葛飾区 情報量ナンバーワン！東京メトロ千代田線 JR常磐線 つくばエクスプレスでのお部屋探しはタウンハウジング綾瀬店にお任せ下さい！ステキなお部屋探しを全力でサポート致します！",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010090910000011191260090001": {
   "id": "CHINTAI_C010090910000011191260090001",
@@ -4014,22 +4903,30 @@
   "floor": 2,
   "year": 1974,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 105000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1974 - ask for the survey",
-   "Details not checked yet"
+   "Asbestos risk: built 1974 - ask for the survey"
   ],
   "plus": [
+   "Elevator",
+   "Sunny side",
    "Near 亀有 station",
    "5 min to station"
   ],
-  "score": 63.8,
+  "score": 68.8,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "南西",
+  "fixed_term": false,
+  "conditions": ".",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C030001150000000000009910003": {
   "id": "CHINTAI_C030001150000000000009910003",
@@ -4051,22 +4948,30 @@
   "floor": 2,
   "year": 1974,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 101000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1974 - ask for the survey",
-   "Details not checked yet"
+   "Asbestos risk: built 1974 - ask for the survey"
   ],
   "plus": [
+   "Elevator",
+   "Sunny side",
    "Near 亀有 station",
    "5 min to station"
   ],
-  "score": 65.3,
+  "score": 70.3,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "南西",
+  "fixed_term": false,
+  "conditions": "家賃保証会社利用必須 角地（なし） エレベーターあり。温水洗浄便座付き。TVインターホン付き。",
+  "extras_text": "その他費用(ﾘﾛｻﾎﾟﾌﾟﾗｽ:2,500円)※毎月",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010041660000005051918190001": {
   "id": "CHINTAI_C010041660000005051918190001",
@@ -4088,21 +4993,28 @@
   "floor": 4,
   "year": 2000,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 110000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 2000 - ask for the survey",
-   "Details not checked yet"
+   "Asbestos risk: built 2000 - ask for the survey"
   ],
   "plus": [
+   "Elevator",
    "Near 西新井 station"
   ],
-  "score": 69.3,
+  "score": 70.3,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "西",
+  "fixed_term": false,
+  "conditions": "二人入居可 / 保証人不要 / 子供可 / 独身可 複数沿線利用可能な北千住駅！都心へのアクセス快適！保証会社利用可能！詳細はご相談ください！お部屋探しはタウンハウジング北千住店へ！",
+  "extras_text": "その他費用(鍵交換:19,800円) / その他費用(保険料:1,100円)",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010041660000005051876670001": {
   "id": "CHINTAI_C010041660000005051876670001",
@@ -4124,22 +5036,29 @@
   "floor": 3,
   "year": 1970,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 125000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1970 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1970 - ask for the survey"
   ],
   "plus": [
    "Near 綾瀬 station",
    "3 min to station"
   ],
   "score": 61.4,
-  "verdict": "match",
-  "kachidoki": false
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "北東",
+  "fixed_term": false,
+  "conditions": "保証人不要 / 独身可 複数沿線利用可能な北千住駅！都心へのアクセス快適！保証会社利用可能！詳細はご相談ください！お部屋探しはタウンハウジング北千住店へ！",
+  "extras_text": "その他費用(鍵交換:33,000円) / その他費用(２４時間サポート費用（必須・２年毎）:19,800円)",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010041660000005051911820001": {
   "id": "CHINTAI_C010041660000005051911820001",
@@ -4161,21 +5080,28 @@
   "floor": 3,
   "year": 1994,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 130000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1994 - ask for the survey",
-   "Details not checked yet"
+   "Asbestos risk: built 1994 - ask for the survey"
   ],
   "plus": [
+   "Elevator",
    "Near 綾瀬 station"
   ],
-  "score": 67.0,
+  "score": 69.0,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "東",
+  "fixed_term": false,
+  "conditions": "二人入居可 / 保証人不要 複数沿線利用可能な北千住駅！都心へのアクセス快適！保証会社利用可能！詳細はご相談ください！お部屋探しはタウンハウジング北千住店へ！",
+  "extras_text": "その他費用(鍵交換:19,800円)",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C030001150000000000000920005": {
   "id": "CHINTAI_C030001150000000000000920005",
@@ -4197,23 +5123,31 @@
   "floor": 2,
   "year": 1995,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 130000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1995 - ask for the survey",
-   "Details not checked yet"
+   "Asbestos risk: built 1995 - ask for the survey"
   ],
   "plus": [
+   "Elevator",
+   "Sunny side",
    "Near 亀有 station",
    "5 min to station",
    "No key money"
   ],
-  "score": 65.2,
+  "score": 73.2,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "南",
+  "fixed_term": false,
+  "conditions": "家賃保証会社利用必須 角地（なし） 更新時、更新事務手数料10,000円（税別）",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C030001150000000000017210001": {
   "id": "CHINTAI_C030001150000000000017210001",
@@ -4235,23 +5169,31 @@
   "floor": 3,
   "year": 1990,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 105000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1990 - ask for the survey",
-   "Details not checked yet"
+   "Asbestos risk: built 1990 - ask for the survey"
   ],
   "plus": [
+   "Elevator",
+   "Sunny side",
    "Near 亀有 station",
    "3 min to station",
    "No key money"
   ],
-  "score": 78.5,
+  "score": 86.5,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "南",
+  "fixed_term": false,
+  "conditions": "家賃保証会社利用必須 角地（なし） 初回保証料総賃料の50％1年毎1万円 更新時事務手数料1万円(税別)",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C030001150000000000036300007": {
   "id": "CHINTAI_C030001150000000000036300007",
@@ -4273,20 +5215,28 @@
   "floor": 1,
   "year": 2012,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 85000,
   "kill": [],
   "warn": [
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting"
   ],
   "plus": [
+   "Sunny side",
    "Near 亀有 station"
   ],
-  "score": 69.5,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 77.5,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "南",
+  "fixed_term": false,
+  "conditions": "家賃保証会社利用可 / 独身限定 角地（なし） デザイナーズ物件。24時間セキュリティシステム。オートロック。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_0000000600000000000029450008": {
   "id": "CHINTAI_0000000600000000000029450008",
@@ -4308,22 +5258,30 @@
   "floor": 3,
   "year": 1988,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 90000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1988 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1988 - ask for the survey"
   ],
   "plus": [
+   "Sunny side",
    "Near 亀有 station",
    "5 min to station"
   ],
-  "score": 70.8,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 78.8,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "南",
+  "fixed_term": false,
+  "conditions": "保証人不要 / 家賃保証会社利用必須 / シニア相談可 / 子供可 / 独身可 保証会社加入要(賃料+管理費の50%)。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C030001150000000000064450002": {
   "id": "CHINTAI_C030001150000000000064450002",
@@ -4345,21 +5303,29 @@
   "floor": 2,
   "year": 1998,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 115000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1998 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1998 - ask for the survey"
   ],
   "plus": [
+   "Sunny side",
    "Near 亀有 station"
   ],
-  "score": 66.9,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 74.9,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "南",
+  "fixed_term": false,
+  "conditions": "二人入居可 / 保証人不要 / 家賃保証会社利用必須 / 子供可 角地（なし） 屋上利用可。追い焚き付き。バス・トイレ別。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010041660000005051933900001": {
   "id": "CHINTAI_C010041660000005051933900001",
@@ -4381,20 +5347,28 @@
   "floor": 3,
   "year": 2013,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 105000,
   "kill": [],
   "warn": [
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting"
   ],
   "plus": [
+   "Sunny side",
    "Near 亀有 station"
   ],
-  "score": 66.0,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 74.0,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "南",
+  "fixed_term": false,
+  "conditions": "二人入居可 / 保証人不要 / 独身可 足立区・葛飾区 情報量ナンバーワン！東京メトロ千代田線 JR常磐線 つくばエクスプレスでのお部屋探しはタウンハウジング綾瀬店にお任せ下さい！ステキなお部屋探しを全力でサポート致します！",
+  "extras_text": "その他費用(鍵交換:27,500円) / その他費用(安心入居サポート:1,100円)",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010106581108850076759080001": {
   "id": "CHINTAI_C010106581108850076759080001",
@@ -4416,20 +5390,28 @@
   "floor": 3,
   "year": 2013,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 105000,
   "kill": [],
   "warn": [
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting"
   ],
   "plus": [
+   "Sunny side",
    "Near 亀有 station"
   ],
-  "score": 66.0,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 74.0,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "南",
+  "fixed_term": false,
+  "conditions": "二人入居可 / 保証人不要 角地（なし） 鍵交換代27500円 入居者サポート料1210円(月額) 初期費用クレジット支払可能！オンライン内覧・オンライン契約等弊社に一度も来店せずとも問題ありません♪弊社ではネットに掲載されている物件も全てご紹介可能になりますので気になる物件は全て申し付けください★",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_0000000600000000001749310009": {
   "id": "CHINTAI_0000000600000000001749310009",
@@ -4451,23 +5433,31 @@
   "floor": 3,
   "year": 1979,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 80000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1979 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1979 - ask for the survey"
   ],
   "plus": [
+   "Sunny side",
    "Near 綾瀬 station",
    "1 min to station",
    "No key money"
   ],
-  "score": 81.3,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 89.3,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "南",
+  "fixed_term": false,
+  "conditions": "保証人不要 / 家賃保証会社利用必須 / 独身可 保証委託料（賃料総額に対し、初回額50％、月額2％）。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C030001150000000000003470005": {
   "id": "CHINTAI_C030001150000000000003470005",
@@ -4489,22 +5479,30 @@
   "floor": 6,
   "year": 1987,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 121000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1987 - ask for the survey",
-   "Details not checked yet"
+   "Asbestos risk: built 1987 - ask for the survey"
   ],
   "plus": [
+   "Elevator",
+   "Sunny side",
    "Near 亀有 station",
    "1 min to station"
   ],
-  "score": 72.3,
+  "score": 80.3,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "南",
+  "fixed_term": false,
+  "conditions": "家賃保証会社利用必須 / 独身可 角地（なし） 久しぶりに空きました。南向きの角部屋。日当り良好。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_0000006890000000008549300001": {
   "id": "CHINTAI_0000006890000000008549300001",
@@ -4526,22 +5524,30 @@
   "floor": 2,
   "year": 1972,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 70000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1972 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1972 - ask for the survey"
   ],
   "plus": [
+   "Sunny side",
    "Near 京成高砂 station",
    "No key money"
   ],
-  "score": 79.9,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 87.9,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "南",
+  "fixed_term": false,
+  "conditions": "ペット相談可（飼育の場合：敷金1ヶ月増） / ルームシェア可 / 保証人不要 / 家賃保証会社利用必須 / 子供可 / 独身可 保証会社加入要(初回月額総額50%、月次月額総額2%)。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010094360000013601183610001": {
   "id": "CHINTAI_C010094360000013601183610001",
@@ -4563,21 +5569,29 @@
   "floor": 2,
   "year": 1972,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 118000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1972 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1972 - ask for the survey"
   ],
   "plus": [
+   "Sunny side",
    "Near 京成高砂 station"
   ],
-  "score": 57.4,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 65.4,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "南",
+  "fixed_term": false,
+  "conditions": "二人入居可 / 保証人不要 ★インターネット上の物件はほぼ全てご紹介可能★京成本線・京成押上線快速特急停車駅の好立地♪【タウンハウジング青砥店】にてご対応★現地待ち合わせ、オンライン内見、オンライン申し込みも対応可能★",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_0000006890000000003217750017": {
   "id": "CHINTAI_0000006890000000003217750017",
@@ -4599,21 +5613,29 @@
   "floor": 2,
   "year": 1972,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 113000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1972 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1972 - ask for the survey"
   ],
   "plus": [
+   "Sunny side",
    "Near 京成高砂 station"
   ],
-  "score": 59.4,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 67.4,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "南",
+  "fixed_term": false,
+  "conditions": "友人同士可 / 保証人不要 / 家賃保証会社利用必須 / シニア相談可 / 子供可 / 独身可 保証会社要（初回1.8万円、月総額の1％＋800円/月）。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_0000006890000000002263180001": {
   "id": "CHINTAI_0000006890000000002263180001",
@@ -4635,21 +5657,29 @@
   "floor": 2,
   "year": 1990,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 123000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1990 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1990 - ask for the survey"
   ],
   "plus": [
+   "Sunny side",
    "Near 京成高砂 station"
   ],
-  "score": 70.7,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 78.7,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "南",
+  "fixed_term": false,
+  "conditions": "保証人不要 / 家賃保証会社利用必須 保証委託料（賃料総額に対し、初回額50％、月額2％）。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010087010000005042672990001": {
   "id": "CHINTAI_C010087010000005042672990001",
@@ -4671,21 +5701,28 @@
   "floor": 2,
   "year": 1990,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 98000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1990 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1990 - ask for the survey"
   ],
   "plus": [
    "Near 京成高砂 station"
   ],
   "score": 70.9,
-  "verdict": "match",
-  "kachidoki": false
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "",
+  "fixed_term": false,
+  "conditions": "★インターネット上の物件はほぼ全てご紹介可能です★現地待ち合わせ、オンライン内見、オンライン申し込みも対応可能★お気軽にご相談ください♪お部屋探しはタウンハウジング新小岩店にお任せください！★",
+  "extras_text": "その他費用(鍵交換:22,000円) / その他費用(書類作成費:11,000円) / その他費用(室内消毒費:16,500円) / その他費用(２４時間緊急サポート:16,500円)",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_0000000780000000002439330004": {
   "id": "CHINTAI_0000000780000000002439330004",
@@ -4707,23 +5744,31 @@
   "floor": 1,
   "year": 1988,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 90000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1988 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1988 - ask for the survey"
   ],
   "plus": [
+   "Sunny side",
    "Near 金町 station",
    "5 min to station",
    "No key money"
   ],
-  "score": 74.7,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 82.7,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "南",
+  "fixed_term": false,
+  "conditions": "友人同士可 / ルームシェア可 / 保証人不要 / 家賃保証会社利用必須 / 子供可 / 独身可 保証会社加入要(45,000円:プラン一例)。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_0000000780000000002427840012": {
   "id": "CHINTAI_0000000780000000002427840012",
@@ -4745,21 +5790,28 @@
   "floor": 3,
   "year": 1989,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 125000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1989 - ask for the survey",
-   "Details not checked yet"
+   "Asbestos risk: built 1989 - ask for the survey"
   ],
   "plus": [
+   "Elevator",
    "Near 金町 station"
   ],
-  "score": 65.0,
+  "score": 67.0,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "東",
+  "fixed_term": false,
+  "conditions": "独身可 / 事務所可 ※事務所として契約される場合の仲介手数料はアイコン表示と異なる場合がございますので詳しくは物件お取り扱い不動産会社にお問合せください。 保証会社加入要(初回月額総額50%、月次月額総額2%)。",
+  "extras_text": "付属設備(バイク置き場:4,000円)",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C030001150000000000000830042": {
   "id": "CHINTAI_C030001150000000000000830042",
@@ -4781,23 +5833,31 @@
   "floor": 10,
   "year": 1982,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 123000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1982 - ask for the survey",
-   "Details not checked yet"
+   "Asbestos risk: built 1982 - ask for the survey"
   ],
   "plus": [
+   "Elevator",
+   "Sunny side",
    "Near 亀有 station",
    "4 min to station",
    "No key money"
   ],
-  "score": 75.0,
+  "score": 83.0,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "南",
+  "fixed_term": false,
+  "conditions": "二人入居可 / 家賃保証会社利用必須 / シニア相談可 角地（なし） ガスコンロ使用可。室内に洗濯機置場あり。商店街に立地。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010087010000005042606490001": {
   "id": "CHINTAI_C010087010000005042606490001",
@@ -4819,21 +5879,28 @@
   "floor": 3,
   "year": 2013,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 130000,
   "kill": [],
   "warn": [
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting"
   ],
   "plus": [
    "Near 亀有 station",
    "5 min to station"
   ],
-  "score": 67.5,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 68.5,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "西",
+  "fixed_term": false,
+  "conditions": "二人入居可 / 保証人不要 / 独身可 ★インターネット上の物件はほぼ全てご紹介可能です★現地待ち合わせ、オンライン内見、オンライン申し込みも対応可能★お気軽にご相談ください♪お部屋探しはタウンハウジング新小岩店にお任せください！★",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010106581108850075884480001": {
   "id": "CHINTAI_C010106581108850075884480001",
@@ -4855,21 +5922,30 @@
   "floor": 1,
   "year": 2013,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 114000,
   "kill": [],
   "warn": [
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting"
   ],
   "plus": [
+   "Foreigners accepted",
    "Near 亀有 station",
    "5 min to station"
   ],
-  "score": 63.2,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 76.2,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "西",
+  "fixed_term": false,
+  "conditions": "二人入居可 / 保証人不要 / 外国人可 角地（なし） 初期費用クレジット支払可能！オンライン内覧・オンライン契約等弊社に一度も来店せずとも問題ありません♪弊社ではネットに掲載されている物件も全てご紹介可能になりますので気になる物件は全て申し付けください★",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true,
+  "foreign_ok": true
  },
  "CHINTAI_0000000780000000002040190000": {
   "id": "CHINTAI_0000000780000000002040190000",
@@ -4891,22 +5967,29 @@
   "floor": 4,
   "year": 1990,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 95000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1990 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1990 - ask for the survey"
   ],
   "plus": [
    "Near 金町 station",
    "No key money"
   ],
-  "score": 69.2,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 70.2,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "西",
+  "fixed_term": false,
+  "conditions": "友人同士可 / ルームシェア可 / 保証人不要 / 家賃保証会社利用必須 / 子供可 / 独身可 保証会社加入要(初回月額総額50%、月次月額総額2%)。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C030001150000000000016420006": {
   "id": "CHINTAI_C030001150000000000016420006",
@@ -4928,23 +6011,31 @@
   "floor": 4,
   "year": 1987,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 75000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1987 - ask for the survey",
-   "Details not checked yet"
+   "Asbestos risk: built 1987 - ask for the survey"
   ],
   "plus": [
+   "Elevator",
+   "Sunny side",
    "Near 亀有 station",
    "5 min to station",
    "No key money"
   ],
-  "score": 73.3,
+  "score": 79.3,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "南東",
+  "fixed_term": false,
+  "conditions": "二人入居可 / 家賃保証会社利用必須 角地（なし） 鍵交換費用17,00円 室内消毒費用21,500円。更新時、更新事務手数料1万円。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C030001150000000000016420007": {
   "id": "CHINTAI_C030001150000000000016420007",
@@ -4966,22 +6057,30 @@
   "floor": 4,
   "year": 1987,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 93000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1987 - ask for the survey",
-   "Details not checked yet"
+   "Asbestos risk: built 1987 - ask for the survey"
   ],
   "plus": [
+   "Elevator",
+   "Sunny side",
    "Near 亀有 station",
    "5 min to station"
   ],
-  "score": 74.5,
+  "score": 80.5,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "南東",
+  "fixed_term": false,
+  "conditions": "二人入居可 / 家賃保証会社利用必須 角地（なし） 更新時、更新事務手数料1万円（税別）。",
+  "extras_text": "その他費用(引落手数料:330円)※毎月",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C030001150000000000000940007": {
   "id": "CHINTAI_C030001150000000000000940007",
@@ -5003,21 +6102,29 @@
   "floor": 3,
   "year": 1996,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 93000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1996 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1996 - ask for the survey"
   ],
   "plus": [
+   "Sunny side",
    "Near 亀有 station"
   ],
-  "score": 75.7,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 83.7,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "南",
+  "fixed_term": false,
+  "conditions": "家賃保証会社利用必須 角地（なし） 室内に洗濯機置場あり。洗面化粧台付き。エアコン1基付き。",
+  "extras_text": "その他費用(駆けつけサービス:550円)※毎月",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C030001150000000000000940003": {
   "id": "CHINTAI_C030001150000000000000940003",
@@ -5039,21 +6146,29 @@
   "floor": 1,
   "year": 1996,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 98000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1996 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1996 - ask for the survey"
   ],
   "plus": [
+   "Sunny side",
    "Near 亀有 station"
   ],
-  "score": 74.5,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 82.5,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "南",
+  "fixed_term": false,
+  "conditions": "家賃保証会社利用必須 角地（なし） 室内に洗濯機置場あり。洗面化粧台付き。",
+  "extras_text": "その他費用(駆けつけサービス:550円)※毎月",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_0000000780000000008871440008": {
   "id": "CHINTAI_0000000780000000008871440008",
@@ -5075,23 +6190,33 @@
   "floor": 3,
   "year": 1973,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 110000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1973 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1973 - ask for the survey"
   ],
   "plus": [
+   "Foreigners accepted",
+   "Sunny side",
    "Near 金町 station",
    "4 min to station",
    "No key money"
   ],
-  "score": 76.2,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 93.2,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "南西",
+  "fixed_term": false,
+  "conditions": "ペット相談可（飼育の場合：敷金1ヶ月増） / 友人同士可 / ルームシェア可 / 楽器相談可 / 家賃保証会社利用必須 / 外国人可 / 留学生可 / シニア相談可 / 子供可 / 事務所可 ※事務所として契約される場合の仲介手数料はアイコン表示と異なる場合がございますので詳しくは物件お取り扱い不動産会社にお問合せください。 保証会社加入要(月額総支払額の50%)。",
+  "extras_text": "付属設備(バイク置き場:3,300円) / 付属設備(駐輪場代金:550円)",
+  "extras": 0,
+  "detail_ok": true,
+  "foreign_ok": true
  },
  "CHINTAI_C010106200000027120319630001": {
   "id": "CHINTAI_C010106200000027120319630001",
@@ -5113,22 +6238,30 @@
   "floor": 5,
   "year": 1984,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 88000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1984 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1984 - ask for the survey"
   ],
   "plus": [
+   "Sunny side",
    "Near 亀有 station",
    "No key money"
   ],
-  "score": 75.1,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 83.1,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "南",
+  "fixed_term": false,
+  "conditions": "二人入居可 / 保証人不要 / 独身可 その他インターネット上の物件も取り扱い可能です！まとめてご案内可能ですので是非ご利用下さいませ！WEB相談・WEB内見・IT重説に対応。来店不要でご契約まで可能です。",
+  "extras_text": "その他費用(除菌代:16,500円) / その他費用(緊急対応サービス費:16,500円)",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010086960000005141722260001": {
   "id": "CHINTAI_C010086960000005141722260001",
@@ -5150,23 +6283,31 @@
   "floor": 3,
   "year": 1973,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 100000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1973 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1973 - ask for the survey"
   ],
   "plus": [
+   "Sunny side",
    "Near 京成高砂 station",
    "4 min to station",
    "No key money"
   ],
-  "score": 76.9,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 84.9,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "南",
+  "fixed_term": false,
+  "conditions": "ペット相談可 / 二人入居可 / ルームシェア可 / 楽器相談可 一部費用クレジット決済可能！詳しくは、お問い合わせくださいませ。",
+  "extras_text": "その他費用(鍵交換:25,000円) / その他費用(契約時メンテナンス費用（償却）:95,000円) / その他費用(安心サポート２年間:11,000円)",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C030001150000000000007600009": {
   "id": "CHINTAI_C030001150000000000007600009",
@@ -5188,21 +6329,29 @@
   "floor": 1,
   "year": 1983,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 90000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1983 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1983 - ask for the survey"
   ],
   "plus": [
+   "Sunny side",
    "Near 亀有 station"
   ],
-  "score": 66.5,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 74.5,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "南",
+  "fixed_term": false,
+  "conditions": "ペット相談可（小型犬・猫のみ）（飼育の場合：敷金1ヶ月増） / 二人入居可 / 家賃保証会社利用必須 / 独身可 角地（なし） 小型犬飼育の場合、敷金1ヶ月増・猫飼育の場合、敷金2ヶ月増（解約時全額償却）。1年未満解約の場合、短期解約違約金として総賃料の1ヶ月分がかかります。更新時、更新料の他に更新事務手数料1万円（税別）。",
+  "extras_text": "その他費用(口座引落手数料:330円)※毎月",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_0000000700000000008790750005": {
   "id": "CHINTAI_0000000700000000008790750005",
@@ -5224,22 +6373,30 @@
   "floor": 2,
   "year": 1983,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 67000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1983 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1983 - ask for the survey"
   ],
   "plus": [
+   "Sunny side",
    "Near 青砥 station",
    "5 min to station"
   ],
-  "score": 71.1,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 79.1,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "南",
+  "fixed_term": false,
+  "conditions": "家賃保証会社利用必須 都市ガス使用。浴室はシャワーのみ。独立洗面台。",
+  "extras_text": "その他費用(月額損害保険料等:1,150円)",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_0000000700000000002833480004": {
   "id": "CHINTAI_0000000700000000002833480004",
@@ -5261,21 +6418,28 @@
   "floor": 3,
   "year": 1993,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 113000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1993 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1993 - ask for the survey"
   ],
   "plus": [
    "Near 青砥 station"
   ],
-  "score": 69.6,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 71.6,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "東",
+  "fixed_term": false,
+  "conditions": "家賃保証会社利用必須 角部屋。室内に洗濯機置場あり。システムキッチン。清掃費実費。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_0000006890000000005274610001": {
   "id": "CHINTAI_0000006890000000005274610001",
@@ -5297,23 +6461,30 @@
   "floor": 1,
   "year": 1994,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 80000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1994 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1994 - ask for the survey"
   ],
   "plus": [
    "Near 京成高砂 station",
    "5 min to station",
    "No key money"
   ],
-  "score": 73.3,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 75.3,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "東",
+  "fixed_term": false,
+  "conditions": "保証人不要 / 家賃保証会社利用必須 保証委託料※総賃料に対し初回50%（最低2万円）月額2％。",
+  "extras_text": "その他費用(月額損害保険料等:980円)",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010087000000005101965880001": {
   "id": "CHINTAI_C010087000000005101965880001",
@@ -5335,22 +6506,30 @@
   "floor": 2,
   "year": 1988,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 93000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1988 - ask for the survey",
-   "Details not checked yet"
+   "Asbestos risk: built 1988 - ask for the survey"
   ],
   "plus": [
+   "Elevator",
+   "Sunny side",
    "Near 綾瀬 station",
    "No key money"
   ],
-  "score": 75.1,
+  "score": 83.1,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "南",
+  "fixed_term": false,
+  "conditions": "独身可 ★インターネット上の物件はほぼ全てご紹介可能★京成本線・京成押上線快速特急停車駅の好立地♪【タウンハウジング青砥店】にてご対応★現地待ち合わせ、オンライン内見、オンライン申し込みも対応可能★",
+  "extras_text": "その他費用(鍵交換:11,000円)",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_0000000700000000000560670008": {
   "id": "CHINTAI_0000000700000000000560670008",
@@ -5372,23 +6551,33 @@
   "floor": 3,
   "year": 1974,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 75000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1974 - ask for the survey",
-   "Details not checked yet"
+   "Asbestos risk: built 1974 - ask for the survey"
   ],
   "plus": [
+   "Elevator",
+   "Foreigners accepted",
+   "Sunny side",
    "Near 青砥 station",
    "5 min to station",
    "No key money"
   ],
-  "score": 72.2,
+  "score": 90.2,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "南東",
+  "fixed_term": false,
+  "conditions": "ペット相談可（飼育の場合：礼金1ヶ月増） / 保証人不要 / 家賃保証会社利用必須 / 外国人可 / 事務所可 ※事務所として契約される場合の仲介手数料はアイコン表示と異なる場合がございますので詳しくは物件お取り扱い不動産会社にお問合せください。 ペット応相談。ペット飼育の場合、礼金1ヵ月分増。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true,
+  "foreign_ok": true
  },
  "CHINTAI_0000000700000000002415900008": {
   "id": "CHINTAI_0000000700000000002415900008",
@@ -5410,22 +6599,29 @@
   "floor": 7,
   "year": 1988,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 88000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1988 - ask for the survey",
-   "Details not checked yet"
+   "Asbestos risk: built 1988 - ask for the survey"
   ],
   "plus": [
+   "Elevator",
    "Near 青砥 station",
    "2 min to station"
   ],
   "score": 76.8,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "北西",
+  "fixed_term": false,
+  "conditions": "家賃保証会社利用必須 / 子供可 清掃費実費。バス・トイレ別。エレベーターあり。角部屋。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010094240661720005545450001": {
   "id": "CHINTAI_C010094240661720005545450001",
@@ -5447,20 +6643,28 @@
   "floor": 3,
   "year": 2013,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 105000,
   "kill": [],
   "warn": [
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting"
   ],
   "plus": [
+   "Sunny side",
    "Near 亀有 station"
   ],
-  "score": 66.0,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 74.0,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "南",
+  "fixed_term": false,
+  "conditions": "二人入居可 / 保証人不要 角地（なし） 鍵交換代27500円 安心入居サポート1210円(月額) 家から徒歩1分にドラッグストア「あおば薬局 亀有店」があります。収納はクロゼット・シューズボックスなど豊富なので、広々と空間を利用することも可能です。多くの方にご好評をいただいている、清潔感のある賃貸物件です。葛飾区や常磐緩行線亀有付近で気になるお部屋を見つけたら、当社へお気軽にお問い合せください。素敵なお部屋探しを全力でお手伝いいたします。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C030001150000000000009730024": {
   "id": "CHINTAI_C030001150000000000009730024",
@@ -5482,22 +6686,30 @@
   "floor": 7,
   "year": 2006,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 115000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 2006 - ask for the survey",
-   "Details not checked yet"
+   "Asbestos risk: built 2006 - ask for the survey"
   ],
   "plus": [
+   "Elevator",
+   "Sunny side",
    "Near 亀有 station",
    "4 min to station"
   ],
-  "score": 63.7,
+  "score": 71.7,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "南",
+  "fixed_term": false,
+  "conditions": "二人入居可 / 保証人不要 / 家賃保証会社利用必須 角地（なし） 追焚給湯式。浴室換気乾燥式。CS受信可。BS受信可。",
+  "extras_text": "退去時必須(鍵交換:22,000円) / 退去時必須(クリーニング:49,500円)",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010087040000005121636930001": {
   "id": "CHINTAI_C010087040000005121636930001",
@@ -5519,22 +6731,29 @@
   "floor": 6,
   "year": 1989,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 130000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1989 - ask for the survey",
-   "Details not checked yet"
+   "Asbestos risk: built 1989 - ask for the survey"
   ],
   "plus": [
+   "Elevator",
    "Near 西葛西 station",
    "2 min to station"
   ],
-  "score": 62.7,
+  "score": 63.7,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "西",
+  "fixed_term": false,
+  "conditions": "二人入居可 / 保証人不要 / 独身可 江戸川区・江東区・市川市・浦安市 情報量ナンバーワン！東京メトロ東西線 都営新宿線 JR京葉線でのお部屋探しはタウンハウジング西葛西店にお任せ下さい！ステキなお部屋探しを全力でサポート致します！",
+  "extras_text": "その他費用(鍵交換:27,500円) / その他費用(契約事務手数料:5,500円) / その他費用(入居者サポート料:1,100円)",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010087000000005101905950001": {
   "id": "CHINTAI_C010087000000005101905950001",
@@ -5556,21 +6775,28 @@
   "floor": 2,
   "year": 1994,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 118000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1994 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1994 - ask for the survey"
   ],
   "plus": [
    "Near 平井 station"
   ],
-  "score": 63.7,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 65.7,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "東",
+  "fixed_term": false,
+  "conditions": "二人入居可 / 保証人不要 ★インターネット上の物件はほぼ全てご紹介可能★京成本線・京成押上線快速特急停車駅の好立地♪【タウンハウジング青砥店】にてご対応★現地待ち合わせ、オンライン内見、オンライン申し込みも対応可能★",
+  "extras_text": "その他費用(鍵交換:25,300円) / その他費用(室内清掃費用:55,000円) / その他費用(マイコンシェルクラブ:18,000円)",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_0000000060000000008270780001": {
   "id": "CHINTAI_0000000060000000008270780001",
@@ -5592,22 +6818,32 @@
   "floor": 3,
   "year": 1977,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 110000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1977 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1977 - ask for the survey"
   ],
   "plus": [
+   "Foreigners accepted",
+   "Sunny side",
    "Near 西葛西 station",
    "4 min to station"
   ],
-  "score": 63.0,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 83.0,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "南",
+  "fixed_term": false,
+  "conditions": "ペット相談可（飼育の場合：敷金1ヶ月増） / 友人同士可 / ルームシェア可 / 保証人不要 / 家賃保証会社利用必須 / 外国人可 / 留学生可 / シニア相談可 / 子供可 / 独身可 / 事務所可 ※事務所として契約される場合の仲介手数料はアイコン表示と異なる場合がございますので詳しくは物件お取り扱い不動産会社にお問合せください。 保証委託料（賃料総額に対し、初回額50％、月額2％）。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true,
+  "foreign_ok": true
  },
  "CHINTAI_0000000070000000001415340015": {
   "id": "CHINTAI_0000000070000000001415340015",
@@ -5629,22 +6865,29 @@
   "floor": 3,
   "year": 1997,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 115000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1997 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1997 - ask for the survey"
   ],
   "plus": [
    "Near 瑞江 station",
    "No key money"
   ],
-  "score": 79.0,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 81.0,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "東",
+  "fixed_term": false,
+  "conditions": "保証人不要 / 家賃保証会社利用必須 / 子供可 / 独身可 保証委託料（賃料総額に対し、初回額50％、月額2％）。",
+  "extras_text": "その他費用(月額損害保険料等:1,300円)",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_0000000060000000001500320015": {
   "id": "CHINTAI_0000000060000000001500320015",
@@ -5666,22 +6909,31 @@
   "floor": 5,
   "year": 1989,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 130000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1989 - ask for the survey",
-   "Details not checked yet"
+   "Asbestos risk: built 1989 - ask for the survey"
   ],
   "plus": [
+   "Elevator",
+   "Foreigners accepted",
    "Near 西葛西 station",
    "3 min to station"
   ],
-  "score": 61.7,
+  "score": 75.7,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "東",
+  "fixed_term": false,
+  "conditions": "保証人不要 / 家賃保証会社利用必須 / 外国人可 / 子供可 / 独身可 保証会社加入要(初回月額総額60%、月次月額総額2%)。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true,
+  "foreign_ok": true
  },
  "CHINTAI_0000000870000000003533890003": {
   "id": "CHINTAI_0000000870000000003533890003",
@@ -5703,21 +6955,29 @@
   "floor": 3,
   "year": 1979,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 98000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1979 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1979 - ask for the survey"
   ],
   "plus": [
+   "Sunny side",
    "Near 平井 station"
   ],
-  "score": 69.9,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 74.9,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "南西",
+  "fixed_term": false,
+  "conditions": "友人同士可 / 家賃保証会社利用可 / 子供可 / 独身可 / 事務所可 ※事務所として契約される場合の仲介手数料はアイコン表示と異なる場合がございますので詳しくは物件お取り扱い不動産会社にお問合せください。 保証会社加入要(初回月額総額50%、月次月額総額2%)。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010087010000005042648390001": {
   "id": "CHINTAI_C010087010000005042648390001",
@@ -5739,20 +6999,27 @@
   "floor": 3,
   "year": 2018,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 127000,
   "kill": [],
   "warn": [
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting"
   ],
   "plus": [
    "Near 小岩 station"
   ],
-  "score": 57.9,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 59.9,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "東",
+  "fixed_term": false,
+  "conditions": "二人入居可 / 保証人不要 / 独身可 ★インターネット上の物件はほぼ全てご紹介可能です★現地待ち合わせ、オンライン内見、オンライン申し込みも対応可能★お気軽にご相談ください♪お部屋探しはタウンハウジング新小岩店にお任せください！★",
+  "extras_text": "その他費用(鍵交換:19,800円) / その他費用(保険料:900円) / その他費用(駆付け料:990円)",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010087000000005101910380001": {
   "id": "CHINTAI_C010087000000005101910380001",
@@ -5774,20 +7041,27 @@
   "floor": 3,
   "year": 2018,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 127000,
   "kill": [],
   "warn": [
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting"
   ],
   "plus": [
    "Near 小岩 station"
   ],
-  "score": 57.9,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 59.9,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "東",
+  "fixed_term": false,
+  "conditions": "二人入居可 / 保証人不要 / 独身可 ★インターネット上の物件はほぼ全てご紹介可能★京成本線・京成押上線快速特急停車駅の好立地♪【タウンハウジング青砥店】にてご対応★現地待ち合わせ、オンライン内見、オンライン申し込みも対応可能★",
+  "extras_text": "その他費用(鍵交換:19,800円) / その他費用(保険料:900円)",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_0000000870000000003070450004": {
   "id": "CHINTAI_0000000870000000003070450004",
@@ -5809,22 +7083,30 @@
   "floor": 2,
   "year": 1985,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 130000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1985 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1985 - ask for the survey"
   ],
   "plus": [
+   "Sunny side",
    "Near 平井 station",
    "4 min to station"
   ],
-  "score": 67.0,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 73.0,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "南東",
+  "fixed_term": false,
+  "conditions": "ルームシェア可 / 家賃保証会社利用必須 / シニア相談可 / 独身可 保証会社要(初回、月額総賃料の50%、更新料1万円/年)。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010087040000005121594370001": {
   "id": "CHINTAI_C010087040000005121594370001",
@@ -5846,22 +7128,29 @@
   "floor": 2,
   "year": 1992,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 97000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1992 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1992 - ask for the survey"
   ],
   "plus": [
    "Near 一之江 station",
    "5 min to station"
   ],
-  "score": 73.7,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 75.7,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "東",
+  "fixed_term": false,
+  "conditions": "二人入居可 / 保証人不要 / 独身可 江戸川区・江東区・市川市・浦安市 情報量ナンバーワン！東京メトロ東西線 都営新宿線 JR京葉線でのお部屋探しはタウンハウジング西葛西店にお任せ下さい！ステキなお部屋探しを全力でサポート致します！",
+  "extras_text": "その他費用(鍵交換:22,000円)",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010087010000005042677870001": {
   "id": "CHINTAI_C010087010000005042677870001",
@@ -5883,23 +7172,30 @@
   "floor": 2,
   "year": 1989,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 128000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1989 - ask for the survey",
-   "Details not checked yet"
+   "Asbestos risk: built 1989 - ask for the survey"
   ],
   "plus": [
+   "Elevator",
    "Near 小岩 station",
    "5 min to station",
    "No key money"
   ],
-  "score": 62.7,
+  "score": 64.7,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "東",
+  "fixed_term": false,
+  "conditions": "二人入居可 / ルームシェア可 ★インターネット上の物件はほぼ全てご紹介可能です★現地待ち合わせ、オンライン内見、オンライン申し込みも対応可能★お気軽にご相談ください♪お部屋探しはタウンハウジング新小岩店にお任せください！★",
+  "extras_text": "その他費用(鍵交換:22,000円) / その他費用(室内清掃費用:66,000円)",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010086960000005141763710001": {
   "id": "CHINTAI_C010086960000005141763710001",
@@ -5921,20 +7217,28 @@
   "floor": 2,
   "year": 2010,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 103000,
   "kill": [],
   "warn": [
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting"
   ],
   "plus": [
+   "Sunny side",
    "Near 小岩 station"
   ],
-  "score": 71.1,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 77.1,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "南東",
+  "fixed_term": false,
+  "conditions": "保証人不要 一部費用クレジット決済可能！詳しくは、お問い合わせくださいませ。",
+  "extras_text": "その他費用(鍵交換:44,000円) / その他費用(安心入居サポート代:1,100円) / その他費用(保険料相当額:900円)",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_0000000390000000002271000013": {
   "id": "CHINTAI_0000000390000000002271000013",
@@ -5956,22 +7260,32 @@
   "floor": 3,
   "year": 1997,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 130000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1997 - ask for the survey",
-   "Details not checked yet"
+   "Asbestos risk: built 1997 - ask for the survey"
   ],
   "plus": [
+   "Elevator",
+   "Foreigners accepted",
+   "Sunny side",
    "Near 小岩 station",
    "5 min to station"
   ],
-  "score": 64.7,
+  "score": 84.7,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "南",
+  "fixed_term": false,
+  "conditions": "友人同士可 / 保証人不要 / 家賃保証会社利用必須 / 外国人可 / 留学生可 / 子供可 / 独身可 保証会社加入要(初回月額総額50%、月次月額総額2%)。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true,
+  "foreign_ok": true
  },
  "CHINTAI_0000000390000000003088630007": {
   "id": "CHINTAI_0000000390000000003088630007",
@@ -5993,21 +7307,30 @@
   "floor": 3,
   "year": 1973,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 92000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1973 - ask for the survey",
-   "Details not checked yet"
+   "Asbestos risk: built 1973 - ask for the survey"
   ],
   "plus": [
+   "Elevator",
+   "Foreigners accepted",
    "Near 小岩 station"
   ],
-  "score": 66.5,
+  "score": 80.5,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "東",
+  "fixed_term": false,
+  "conditions": "友人同士可 / 家賃保証会社利用可 / 外国人可 / シニア相談可 / 子供可 / 独身可 保証会社加入要(初回月額総額50%、月次月額総額2%)。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true,
+  "foreign_ok": true
  },
  "CHINTAI_C010086960000005141745290001": {
   "id": "CHINTAI_C010086960000005141745290001",
@@ -6029,22 +7352,29 @@
   "floor": 2,
   "year": 1988,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 110000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1988 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1988 - ask for the survey"
   ],
   "plus": [
    "Near 船堀 station",
    "No key money"
   ],
   "score": 74.5,
-  "verdict": "match",
-  "kachidoki": false
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "",
+  "fixed_term": false,
+  "conditions": "保証人不要 一部費用クレジット決済可能！詳しくは、お問い合わせくださいませ。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_0000000710000000003729620013": {
   "id": "CHINTAI_0000000710000000003729620013",
@@ -6066,22 +7396,30 @@
   "floor": 4,
   "year": 1990,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 125000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1990 - ask for the survey",
-   "Details not checked yet"
+   "Asbestos risk: built 1990 - ask for the survey"
   ],
   "plus": [
+   "Elevator",
+   "Sunny side",
    "Near 葛西 station",
    "No key money"
   ],
-  "score": 73.0,
+  "score": 81.0,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "南",
+  "fixed_term": false,
+  "conditions": "保証人不要 / 家賃保証会社利用必須 / 子供可 / 独身可 保証会社加入要(初回、月額総支払額の50%)。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010094240661720005400150001": {
   "id": "CHINTAI_C010094240661720005400150001",
@@ -6103,22 +7441,29 @@
   "floor": 4,
   "year": 1990,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 99000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1990 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1990 - ask for the survey"
   ],
   "plus": [
    "Near 西葛西 station",
    "2 min to station"
   ],
   "score": 73.1,
-  "verdict": "match",
-  "kachidoki": false
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "北西",
+  "fixed_term": false,
+  "conditions": "二人入居可 / 家賃保証会社利用必須 角地（なし） 退去時ルームクリーニング費45100円 退去時エアコン洗浄費／1台12100円 鍵交換代19800円 ・照明器具2台 ・1年未満解約時1ヶ月分の短期違約あり ・個人契約は電子契約となります ・解約予告：個人40日・法人30日",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_0000000870000000002623260004": {
   "id": "CHINTAI_0000000870000000002623260004",
@@ -6140,22 +7485,32 @@
   "floor": 2,
   "year": 1978,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 90000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1978 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1978 - ask for the survey"
   ],
   "plus": [
+   "Foreigners accepted",
+   "Sunny side",
    "Near 平井 station",
    "No key money"
   ],
-  "score": 69.6,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 86.6,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "南西",
+  "fixed_term": false,
+  "conditions": "友人同士可 / ルームシェア可 / 保証人不要 / 家賃保証会社利用必須 / 外国人可 / 留学生可 / シニア相談可 / 独身可 保証会社加入要(月額総支払額の50%、10,000円/年)。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true,
+  "foreign_ok": true
  },
  "CHINTAI_C010087000000005101956310001": {
   "id": "CHINTAI_C010087000000005101956310001",
@@ -6177,20 +7532,28 @@
   "floor": 1,
   "year": 2015,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 117000,
   "kill": [],
   "warn": [
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting"
   ],
   "plus": [
+   "Sunny side",
    "Near 小岩 station"
   ],
-  "score": 65.5,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 73.5,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "南",
+  "fixed_term": false,
+  "conditions": "二人入居可 / 保証人不要 / 子供可 / 独身可 ★インターネット上の物件はほぼ全てご紹介可能★京成本線・京成押上線快速特急停車駅の好立地♪【タウンハウジング青砥店】にてご対応★現地待ち合わせ、オンライン内見、オンライン申し込みも対応可能★",
+  "extras_text": "その他費用(鍵交換:29,700円) / その他費用(保険料:1,100円) / その他費用(駆付け料:990円)",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_0000000830000000008212400008": {
   "id": "CHINTAI_0000000830000000008212400008",
@@ -6212,21 +7575,30 @@
   "floor": 3,
   "year": 2020,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 130000,
   "kill": [],
-  "warn": [
-   "Details not checked yet"
-  ],
+  "warn": [],
   "plus": [
+   "Elevator",
+   "Foreigners accepted",
+   "Sunny side",
    "Near 船堀 station",
    "5 min to station"
   ],
-  "score": 60.4,
+  "score": 77.4,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "南西",
+  "fixed_term": false,
+  "conditions": "友人同士可 / ルームシェア可 / 外国人可 / シニア相談可 / 子供可 / 独身可 保証会社加入要(月額総支払額の50%、10,000円/年)。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true,
+  "foreign_ok": true
  },
  "CHINTAI_0000002590000000009160750006": {
   "id": "CHINTAI_0000002590000000009160750006",
@@ -6248,20 +7620,28 @@
   "floor": 2,
   "year": 2012,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 125000,
   "kill": [],
   "warn": [
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting"
   ],
   "plus": [
+   "Sunny side",
    "Near 新小岩 station"
   ],
-  "score": 60.9,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 68.9,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "南",
+  "fixed_term": false,
+  "conditions": "保証人不要 / 家賃保証会社利用必須 / シニア相談可 / 独身可 保証会社加入要(10,000円～)。オートロック。",
+  "extras_text": "その他費用(月額損害保険料等:1,100円)",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_0000000870000000002871570004": {
   "id": "CHINTAI_0000000870000000002871570004",
@@ -6283,21 +7663,31 @@
   "floor": 1,
   "year": 1990,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 123000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1990 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1990 - ask for the survey"
   ],
   "plus": [
+   "Foreigners accepted",
+   "Sunny side",
    "Near 平井 station"
   ],
-  "score": 61.3,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 78.3,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "南西",
+  "fixed_term": false,
+  "conditions": "家賃保証会社利用必須 / 外国人可 / シニア相談可 / 子供可 / 独身可 保証会社加入要(初回月額総額50%、月次月額総額2%)。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true,
+  "foreign_ok": true
  },
  "CHINTAI_0000000870000000008486650011": {
   "id": "CHINTAI_0000000870000000008486650011",
@@ -6319,21 +7709,30 @@
   "floor": 9,
   "year": 2010,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 129000,
   "kill": [],
-  "warn": [
-   "Details not checked yet"
-  ],
+  "warn": [],
   "plus": [
+   "Elevator",
+   "Foreigners accepted",
+   "Sunny side",
    "Near 平井 station",
    "3 min to station"
   ],
-  "score": 67.2,
+  "score": 84.2,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "南西",
+  "fixed_term": false,
+  "conditions": "友人同士可 / ルームシェア可 / 保証人不要 / 家賃保証会社利用必須 / 外国人可 / 留学生可 / シニア相談可 / 独身可 保証会社加入要(初回、月額総支払額の50%)。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true,
+  "foreign_ok": true
  },
  "CHINTAI_C010094240661720005442230001": {
   "id": "CHINTAI_C010094240661720005442230001",
@@ -6355,23 +7754,33 @@
   "floor": 2,
   "year": 1981,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 80000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1981 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1981 - ask for the survey"
   ],
   "plus": [
+   "Foreigners accepted",
+   "Sunny side",
    "Near 船堀 station",
    "5 min to station",
    "No key money"
   ],
-  "score": 83.1,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 103.1,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "南",
+  "fixed_term": false,
+  "conditions": "家賃保証会社利用必須 / 事務所可 ※事務所として契約される場合の仲介手数料はアイコン表示と異なる場合がございますので詳しくは物件お取り扱い不動産会社にお問合せください。 角地（なし） 入居サポート代/2年16500円 害虫駆除代16500円 清掃代（契約時）66000円 鍵交換代14300円 口座引落手数料440円(月額) バイク相談可能：車種、金額要相談になります。 外国籍相談可能 契約中の解約は違約金有(賃料1ヶ月分)",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true,
+  "foreign_ok": true
  },
  "CHINTAI_C010087010000005042626220001": {
   "id": "CHINTAI_C010087010000005042626220001",
@@ -6393,20 +7802,28 @@
   "floor": 1,
   "year": 2012,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 130000,
   "kill": [],
   "warn": [
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting"
   ],
   "plus": [
+   "Sunny side",
    "Near 瑞江 station"
   ],
-  "score": 56.7,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 61.7,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "南西",
+  "fixed_term": false,
+  "conditions": "二人入居可 / 保証人不要 / 独身可 ★インターネット上の物件はほぼ全てご紹介可能です★現地待ち合わせ、オンライン内見、オンライン申し込みも対応可能★お気軽にご相談ください♪お部屋探しはタウンハウジング新小岩店にお任せください！★",
+  "extras_text": "その他費用(消毒費:22,000円) / その他費用(契約事務手数料:3,300円) / その他費用(デジタル錠カード発行料:11,000円) / その他費用(24時間サポート料:550円) / その他費用(暮らしあんしんパック:2,200円)",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010087010000005042677200001": {
   "id": "CHINTAI_C010087010000005042677200001",
@@ -6428,21 +7845,28 @@
   "floor": 5,
   "year": 1974,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 100000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1974 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1974 - ask for the survey"
   ],
   "plus": [
    "Near 平井 station"
   ],
   "score": 71.4,
-  "verdict": "match",
-  "kachidoki": false
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "",
+  "fixed_term": false,
+  "conditions": "★インターネット上の物件はほぼ全てご紹介可能です★現地待ち合わせ、オンライン内見、オンライン申し込みも対応可能★お気軽にご相談ください♪お部屋探しはタウンハウジング新小岩店にお任せください！★",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010094240661720005509270001": {
   "id": "CHINTAI_C010094240661720005509270001",
@@ -6464,20 +7888,27 @@
   "floor": 1,
   "year": 2017,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 113000,
   "kill": [],
   "warn": [
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting"
   ],
   "plus": [
    "Near 小岩 station"
   ],
-  "score": 66.1,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 67.1,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "西",
+  "fixed_term": false,
+  "conditions": "家賃保証会社利用必須 角地（なし） 鍵交換代29700円 保険料1100円(月額) 駆付け料990円(月額) オオゼキ 南小岩店まで徒歩2分です。室内設備は浴室乾燥機・洗面所独立などが揃っているので、快適に過ごしやすいお部屋になります。モニター越しに来訪者を確認し、インターホンを通じて室内から会話することができます。お部屋探しも楽しくワクワクしながら選びましょう。江戸川区エリアの総武線小岩近くの情報が満載です。是非、お問い合せ下さい。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_0000000390000000007274520020": {
   "id": "CHINTAI_0000000390000000007274520020",
@@ -6499,21 +7930,30 @@
   "floor": 3,
   "year": 1981,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 92000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1981 - ask for the survey",
-   "Details not checked yet"
+   "Asbestos risk: built 1981 - ask for the survey"
   ],
   "plus": [
+   "Elevator",
+   "Foreigners accepted",
    "Near 小岩 station"
   ],
-  "score": 72.8,
+  "score": 84.8,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "北",
+  "fixed_term": false,
+  "conditions": "保証人不要 / 家賃保証会社利用必須 / 外国人可 / 子供可 / 独身可 保証会社加入要(月額総支払額の50%、10,000円/年)。",
+  "extras_text": "付属設備(バイク置き場:3,000円)",
+  "extras": 0,
+  "detail_ok": true,
+  "foreign_ok": true
  },
  "CHINTAI_0000003530000000000487930006": {
   "id": "CHINTAI_0000003530000000000487930006",
@@ -6535,21 +7975,29 @@
   "floor": 3,
   "year": 1998,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 120000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1998 - ask for the survey",
-   "Details not checked yet"
+   "Asbestos risk: built 1998 - ask for the survey"
   ],
   "plus": [
+   "Elevator",
+   "Sunny side",
    "Near 小岩 station"
   ],
-  "score": 62.3,
+  "score": 70.3,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "南",
+  "fixed_term": false,
+  "conditions": "ペット相談可（飼育の場合：敷金1ヶ月増） / 保証人不要 / 家賃保証会社利用必須 保証会社加入要(初回保証料賃料の50%、月次保証料3%)。",
+  "extras_text": "その他費用(月額損害保険料等:1,150円)",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_0000003530000000000487930024": {
   "id": "CHINTAI_0000003530000000000487930024",
@@ -6571,21 +8019,31 @@
   "floor": 5,
   "year": 1998,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 120000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1998 - ask for the survey",
-   "Details not checked yet"
+   "Asbestos risk: built 1998 - ask for the survey"
   ],
   "plus": [
+   "Elevator",
+   "Foreigners accepted",
+   "Sunny side",
    "Near 小岩 station"
   ],
-  "score": 61.1,
+  "score": 78.1,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "南西",
+  "fixed_term": false,
+  "conditions": "ペット相談可（飼育の場合：敷金1ヶ月増） / 外国人可 / 留学生可 保証委託料（賃料総額に対し、初回額50％、月額2％）。",
+  "extras_text": "その他費用(月額損害保険料等:1,150円)",
+  "extras": 0,
+  "detail_ok": true,
+  "foreign_ok": true
  },
  "CHINTAI_0000000060000000006165400004": {
   "id": "CHINTAI_0000000060000000006165400004",
@@ -6607,22 +8065,30 @@
   "floor": 7,
   "year": 1986,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 100000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1986 - ask for the survey",
-   "Details not checked yet"
+   "Asbestos risk: built 1986 - ask for the survey"
   ],
   "plus": [
+   "Elevator",
+   "Sunny side",
    "Near 西葛西 station",
    "2 min to station"
   ],
-  "score": 70.6,
+  "score": 78.6,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "南",
+  "fixed_term": false,
+  "conditions": "家賃保証会社利用必須 / 子供可 保証会社要(初回、月額総賃料の50%、更新料1万円/年)。",
+  "extras_text": "付属設備(バイク置き場:1,080円)",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_0000000060000000000782720010": {
   "id": "CHINTAI_0000000060000000000782720010",
@@ -6644,22 +8110,30 @@
   "floor": 5,
   "year": 1989,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 115000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1989 - ask for the survey",
-   "Details not checked yet"
+   "Asbestos risk: built 1989 - ask for the survey"
   ],
   "plus": [
+   "Elevator",
+   "Sunny side",
    "Near 西葛西 station",
    "4 min to station"
   ],
-  "score": 64.8,
+  "score": 72.8,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "南",
+  "fixed_term": false,
+  "conditions": "家賃保証会社利用必須 / 子供可 駅近。更新事務手数料0.55ヶ月。安心のオートロック。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_C010087040000005121637900001": {
   "id": "CHINTAI_C010087040000005121637900001",
@@ -6681,22 +8155,30 @@
   "floor": 4,
   "year": 1986,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 110000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1986 - ask for the survey",
-   "Details not checked yet"
+   "Asbestos risk: built 1986 - ask for the survey"
   ],
   "plus": [
+   "Elevator",
+   "Sunny side",
    "Near 小岩 station",
    "2 min to station"
   ],
-  "score": 73.6,
+  "score": 79.6,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "南東",
+  "fixed_term": false,
+  "conditions": "江戸川区・江東区・市川市・浦安市 情報量ナンバーワン！東京メトロ東西線 都営新宿線 JR京葉線でのお部屋探しはタウンハウジング西葛西店にお任せ下さい！ステキなお部屋探しを全力でサポート致します！",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_0000000830000000003441650011": {
   "id": "CHINTAI_0000000830000000003441650011",
@@ -6718,23 +8200,31 @@
   "floor": 1,
   "year": 1997,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 95000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1997 - ask for the survey",
-   "Details not checked yet"
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1997 - ask for the survey"
   ],
   "plus": [
+   "Sunny side",
    "Near 船堀 station",
    "4 min to station",
    "No key money"
   ],
-  "score": 77.7,
-  "verdict": "match",
-  "kachidoki": false
+  "score": 83.7,
+  "verdict": "watch",
+  "kachidoki": false,
+  "elevator": false,
+  "direction": "南東",
+  "fixed_term": false,
+  "conditions": "家賃保証会社利用必須 / 子供可 保証会社加入要(賃料+管理費の100%)。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
  },
  "CHINTAI_0000000830000000002527970013": {
   "id": "CHINTAI_0000000830000000002527970013",
@@ -6756,20 +8246,109 @@
   "floor": 3,
   "year": 1988,
   "first_seen": "2026-12-10T11:37:55+09:00",
-  "last_seen": "2026-12-10T11:37:55+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
   "gone": false,
   "misses": 0,
   "total": 120000,
   "kill": [],
   "warn": [
-   "Asbestos risk: built 1988 - ask for the survey",
-   "Details not checked yet"
+   "Asbestos risk: built 1988 - ask for the survey"
   ],
   "plus": [
+   "Elevator",
    "Near 船堀 station"
   ],
-  "score": 66.0,
+  "score": 68.0,
   "verdict": "match",
-  "kachidoki": false
+  "kachidoki": false,
+  "elevator": true,
+  "direction": "東",
+  "fixed_term": false,
+  "conditions": "家賃保証会社利用必須 保証会社加入要(初回月額総額50%、月次月額総額2%)。",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true
+ },
+ "Century21_070601-1699c": {
+  "kachidoki": false,
+  "id": "Century21_070601-1699c",
+  "source": "Century21",
+  "ward_code": "13108",
+  "ward": "Koto",
+  "url": "https://www.century21.jp/rent/tokyo/13108/detail/070601-1699c",
+  "name": "江東区大島１丁目のアパート",
+  "address": "東京都 江東区 大島１丁目",
+  "station": "西大島駅 徒歩6分 東京都新宿線",
+  "walk": 6,
+  "hub": "",
+  "rent": 78000,
+  "mgmt": 2000,
+  "deposit": "1ヶ月",
+  "keymoney": "1ヶ月",
+  "layout": "2DK",
+  "area": 32.0,
+  "floor": 2,
+  "year": 1979,
+  "first_seen": "2026-12-10T11:50:21+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
+  "gone": false,
+  "misses": 0,
+  "direction": "東",
+  "fixed_term": false,
+  "conditions": "火災保険：21,000円（2年） 家賃保証：加入要 50％ 仲介手数料：なし",
+  "extras_text": "",
+  "extras": 0,
+  "detail_ok": true,
+  "total": 80000,
+  "kill": [],
+  "warn": [
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1979 - ask for the survey"
+  ],
+  "plus": [],
+  "score": 79.9,
+  "verdict": "watch"
+ },
+ "Century21_130201-1720c": {
+  "kachidoki": false,
+  "id": "Century21_130201-1720c",
+  "source": "Century21",
+  "ward_code": "13108",
+  "ward": "Koto",
+  "url": "https://www.century21.jp/rent/tokyo/13108/detail/130201-1720c",
+  "name": "みまさかビル",
+  "address": "東京都 江東区 千石２丁目９－２５",
+  "station": "東陽町駅 徒歩7分 東京地下鉄東西線",
+  "walk": 7,
+  "hub": "",
+  "rent": 83000,
+  "mgmt": 3000,
+  "deposit": "1ヶ月",
+  "keymoney": "1ヶ月",
+  "layout": "2DK",
+  "area": 35.0,
+  "floor": 3,
+  "year": 1983,
+  "first_seen": "2026-12-10T11:50:21+09:00",
+  "last_seen": "2026-12-10T11:50:21+09:00",
+  "gone": false,
+  "misses": 0,
+  "direction": "南",
+  "fixed_term": false,
+  "conditions": "火災保険：20,000円（2年） バルコニー",
+  "extras_text": "鍵交換費用：22,000円",
+  "extras": 0,
+  "detail_ok": true,
+  "total": 86000,
+  "kill": [],
+  "warn": [
+   "Elevator not listed - ask before visiting",
+   "Asbestos risk: built 1983 - ask for the survey"
+  ],
+  "plus": [
+   "Sunny side"
+  ],
+  "score": 87.0,
+  "verdict": "watch"
  }
 }

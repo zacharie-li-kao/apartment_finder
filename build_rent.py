@@ -64,8 +64,12 @@ def template():
     sub("Tokyo Apartment Watch", "Tokyo Rental Watch")
     sub("Buy · budget ¥40,000,000 · Sumida &amp; Koto first",
         "Rent · ¥130,000/month all in · 30 m²+ · Sumida, Koto &amp; central first")
-    sub(">Near-misses<", ">Fixed-term<")
-    sub(">Near-miss<", ">Fixed-term lease<")
+    sub(">Near-misses<", ">Elevator not listed<")
+    sub(">Near-miss<", ">Elevator not listed<")
+    sub(">Clean matches<", ">With elevator<")
+    sub('<button data-v="all" class="on">All</button>', '<button data-v="all" class="on">With elevator</button>')
+    sub('<button data-v="match">Matches</button>', "")
+    sub("return d.verdict !== 'reject' || s === 1;", "return d.verdict === 'match' || s === 1;")
     sub("'apt-flags-v1'", "'rent-flags-v1'")
     sub("'apt-prefs-v1'", "'rent-prefs-v1'")
     sub("n == null ? '\u2014' : '¥' + (n * 10000).toLocaleString()",

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""One watch cycle: scan every source, rebuild index.html, report what changed."""
+"""One watch cycle: scan every source, rebuild docs/index.html, report what changed."""
 import json, os, subprocess, sys, time
 from datetime import datetime, timezone, timedelta
 
@@ -11,15 +11,15 @@ ENV = {**os.environ, "PYTHONUTF8": "1", "PYTHONIOENCODING": "utf-8"}
 
 
 def snapshot():
-    p = os.path.join(HERE, "db.json")
+    p = os.path.join(HERE, "rent_db.json")
     if not os.path.exists(p):
         return {}
-    return {k: (v.get("price"), v.get("gone", False))
+    return {k: v.get("gone", False)
             for k, v in json.load(open(p, encoding="utf-8")).items()}
 
 
 LOCK = os.path.join(HERE, ".cycle.lock")
-MAX_CYCLE_MIN = 45      # a healthy cycle is ~19 min
+MAX_CYCLE_MIN = 120     # a first cycle fetches every listing page
 
 
 def _holder_alive():
@@ -77,53 +77,31 @@ def main():
 def run():
     before = snapshot()
     failed, incomplete = [], []
-    for script in ("scan.py", "scan_gems.py", "build.py"):
-        p = os.path.join(HERE, script)
-        if not os.path.exists(p):
-            continue
-        r = subprocess.run([PY, "-u", p], cwd=HERE, env=ENV,
+    for script in ("scan_rent.py", "build_rent.py"):
+        r = subprocess.run([PY, "-u", os.path.join(HERE, script)], cwd=HERE, env=ENV,
                            capture_output=True, text=True,
                            encoding="utf-8", errors="replace")
         out = (r.stdout or "") + (r.stderr or "")
         print(out, end="")
-        # Always persist the scan transcript ourselves.  It used to be written
-        # only by watch.bat's redirect, so a cycle started any other way lost
-        # its throttling warnings.
-        with open(os.path.join(HERE, "watch_run.log"), "a",
-                  encoding="utf-8") as f:
+        with open(os.path.join(HERE, "watch_run.log"), "a", encoding="utf-8") as f:
             f.write(out)
-        for ln in out.splitlines():
-            if "INCOMPLETE" in ln:
-                incomplete.append(ln.split()[0])
+        incomplete += [ln.split()[0] for ln in out.splitlines() if "INCOMPLETE" in ln]
         if r.returncode:
             failed.append(script)
+            break
 
-    db = json.load(open(os.path.join(HERE, "db.json"), encoding="utf-8"))
-    new, moved, gone = [], [], []
-    for k, v in db.items():
-        if k not in before:
-            if not v.get("gone") and v.get("verdict") != "reject":
-                new.append(v)
-        else:
-            op, og = before[k]
-            if op and v.get("price") and v["price"] != op:
-                moved.append((v, op))
-            if v.get("gone") and not og:
-                gone.append(v)
+    db = json.load(open(os.path.join(HERE, "rent_db.json"), encoding="utf-8"))
+    new = [v for k, v in db.items()
+           if k not in before and not v.get("gone") and v.get("verdict") != "reject"]
+    gone = [v for k, v in db.items() if v.get("gone") and k in before and not before[k]]
 
     now = datetime.now(JST).strftime("%Y-%m-%d %H:%M")
-    lines = [f"[{now} JST] {len(db)} tracked · "
-             f"{sum(1 for v in db.values() if not v.get('gone'))} live · "
-             f"+{len(new)} new · {len(moved)} price changes · {len(gone)} delisted"]
+    lines = [("!! FAILED: " + ", ".join(failed) + " " if failed else "") +
+             f"[{now} JST] {len(db)} tracked, {sum(not v.get('gone') for v in db.values())} live, "
+             f"+{len(new)} new, {len(gone)} delisted, {len(incomplete)} incomplete fetches"]
     for v in sorted(new, key=lambda x: -x.get("score", 0))[:15]:
-        lines.append(f"  NEW  {v.get('score')} {v.get('ward')} {v.get('name','')[:26]} "
-                     f"{v.get('price')}万 {v.get('area')}m² {v.get('floor')}F "
-                     f"{v.get('direction') or '?'} — {v['url']}")
-    for v, op in moved[:15]:
-        lines.append(f"  PRICE {v.get('ward')} {v.get('name','')[:26]} "
-                     f"{op}万 → {v.get('price')}万 — {v['url']}")
-    for v in gone[:10]:
-        lines.append(f"  GONE {v.get('ward')} {v.get('name','')[:26]}")
+        lines.append(f"  NEW {v['score']} {v['ward']} {v['name'][:26]} \u00a5{v['total']} "
+                     f"{v['area']}m2 {v['layout']} {v['url']}")
 
     report = "\n".join(lines)
     print(report)

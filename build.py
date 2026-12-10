@@ -12,7 +12,8 @@ WARD_JP = {"Sumida": "墨田区", "Koto": "江東区", "Taito": "台東区", "Ch
            "Chiyoda": "千代田区", "Shinjuku": "新宿区", "Toshima": "豊島区",
            "Katsushika": "葛飾区", "Kita": "北区", "Arakawa": "荒川区",
            "Itabashi": "板橋区", "Nerima": "練馬区", "Edogawa": "江戸川区",
-           "Adachi": "足立区"}
+           "Adachi": "足立区", "Shinagawa": "品川区", "Meguro": "目黒区",
+           "Ota": "大田区", "Nakano": "中野区"}
 
 LINE_JP = [("東武伊勢崎線", "Tobu Isesaki"), ("東武スカイツリーライン", "Tobu Skytree"),
            ("都営浅草線", "Toei Asakusa"), ("都営大江戸線", "Toei Oedo"),

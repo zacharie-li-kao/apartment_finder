@@ -10,6 +10,8 @@ from datetime import datetime, timezone, timedelta
 
 import requests
 
+from build import WARD_JP
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 DB = os.path.join(HERE, "rent_db.json")
 JST = timezone(timedelta(hours=9))
@@ -54,10 +56,20 @@ def get(s, url, tries=3):
                 time.sleep(random.uniform(0.8, 1.4))
                 return r.text
             err = f"HTTP {r.status_code}"
+            if r.status_code == 404:
+                break  # retrying a missing page is pointless
         except requests.RequestException as e:
             err = type(e).__name__
         time.sleep(4 * (i + 1))
     raise IOError(f"{err} {url}")
+
+
+class Partial(IOError):
+    """A page failed after some were read: keep those rows, but delist nothing."""
+
+    def __init__(self, rows, why):
+        super().__init__(why)
+        self.rows = rows
 
 
 # ------------------------------------------------------------- small parsers --
@@ -148,7 +160,11 @@ def suumo(s, w):
     base = f"https://suumo.jp/chintai/tokyo/sc_{WARDS[w][2]}/?ct=13.0&mb=30&et=15&pc=50"
     out, seen = [], set()
     for page in range(1, 80):
-        h = get(s, f"{base}&page={page}")
+        time.sleep(6)  # SUUMO answers 503 to anything faster
+        try:
+            h = get(s, f"{base}&page={page}")
+        except IOError as e:
+            raise Partial(out, e) if out else e
         rows = parse_suumo(h, w)
         new = [r for r in rows if r["id"] not in seen]
         if not new:
@@ -225,32 +241,38 @@ def parse_chintai(h, w):
                 one(r'c-cassette-list__spec">\s*<span>(.*?)</span>', a),
                 num(r"([\d.]+)", one(r'area-num">(.*?)</span>', a)),
                 floor_of(one(r'c-cassette-list__room">(.*?)</div>', a)),
-                year_of(age)))
+                year_of(age), elevator="#エレベーター<" in a))
     return out
 
 
 def able(s, w):
     base = f"https://www.able.co.jp/tokyo/area/{w}/list/"
     out, seen = [], set()
-    # the /foreigner/ list is ABLE's own "foreigners accepted" filter
-    for path, foreign in ((base + "?p=3&o=&i={}", False), (base + "foreigner/?p=3&o=&i={}", True)):
+    # /foreigner/ and /elevator/ are ABLE's own filters: they tag rows of the full list
+    for path, tag in ((base + "?p=3&o=&i={}", None), (base + "foreigner/?p=3&o=&i={}", "foreign_ok"),
+                      (base + "elevator/?p=3&o=&i={}", "elevator")):
         for page in range(1, 120):
-            h = get(s, path.format(page))
+            try:
+                h = get(s, path.format(page))
+            except IOError as e:
+                if "HTTP 404" in str(e) and page > 1:
+                    break  # ABLE answers 404 past the last page
+                raise
             rows = parse_able(h, w)
-            if foreign:
+            if tag:
                 ids = {r["id"] for r in rows}
                 for r in out:
                     if r["id"] in ids:
-                        r["foreign_ok"] = True
-                new = [i for i in ids if ("f", i) not in seen]
-                seen.update(("f", i) for i in new)
+                        r[tag] = True
+                new = [i for i in ids if (tag, i) not in seen]
+                seen.update((tag, i) for i in new)
             else:
                 new = [r for r in rows if r["id"] not in seen]
                 seen.update(r["id"] for r in new)
                 out += new
             if not new:
                 break
-        if not foreign and not out and "m-list_cassette" not in h:
+        if not tag and not out and "m-list_cassette" not in h:
             raise IOError("no listings (layout changed or blocked)")
     return out
 
@@ -332,7 +354,54 @@ def century21(s, w):
     return out
 
 
-SOURCES = {"SUUMO": suumo, "CHINTAI": chintai, "ABLE": able,
+UR_API = "https://chintai.r6.ur-net.go.jp/chintai/api/"
+UR_CACHE = []
+
+
+def ur_post(s, path, data):
+    r = s.post(UR_API + path, data=data, timeout=45, headers={"Referer": "https://www.ur-net.go.jp/"})
+    r.raise_for_status()
+    time.sleep(random.uniform(0.5, 1.0))
+    return r.json() or []
+
+
+def ur(s, w):
+    """UR public housing: no key money or agent fee, open to foreign residents."""
+    if not UR_CACHE:
+        for area in ("01", "02", "03", "04", "05"):
+            UR_CACHE.extend(ur_post(s, "bukken/search/list_bukken/",
+                                    {"mode": "area", "tdfk": "13", "area": area, "pageIndex": "0"}))
+        if not UR_CACHE:
+            raise IOError("empty building list")
+    out = []
+    for b in UR_CACHE:
+        if b["skcs"] != build_ward_jp(w) or not b.get("roomCount"):
+            continue
+        shisya, rest = b["id"].split("_")
+        stations = [txt(x).replace("｢", "「").replace("｣", "」")
+                    for x in re.findall(r"<li>(.*?)</li>", b.get("access", ""), re.S)]
+        for page in range(10):
+            rooms = ur_post(s, "bukken/detail/detail_bukken_room/",
+                            {"shisya": shisya, "danchi": rest[:3], "shikibetu": rest[3:],
+                             "orderByField": "0", "orderBySort": "0", "pageIndex": str(page)})
+            for o in rooms:
+                out.append(rec(
+                    "UR", w, b["id"] + "_" + o["id"],
+                    "https://www.ur-net.go.jp" + o["roomDetailLink"], f"{b['name']} {o['name']}",
+                    "東京都" + b["skcs"] + " " + b["name"], stations, yen(o["rent"]), yen(o["commonfee"]),
+                    o.get("shikikin", ""), "なし", o["type"],
+                    num(r"([\d.]+)", html.unescape(o["floorspace"])), floor_of(o["floor"]), None,
+                    foreign_ok=True, detail_ok=True))
+            if not rooms or len(out) >= int(rooms[0].get("allCount") or 0):
+                break
+    return out
+
+
+def build_ward_jp(w):
+    return WARD_JP[WARDS[w][0]]
+
+
+SOURCES = {"UR": ur, "SUUMO": suumo, "CHINTAI": chintai, "ABLE": able,
            "Livable": livable, "Century21": century21}
 
 
@@ -344,7 +413,7 @@ def fields(h):
                 r"<dt[^>]*>(.*?)</dt>\s*<dd[^>]*>(.*?)</dd>",
                 r'cell-label[^"]*"[^>]*>(.*?)</\w+>\s*<\w+ class="[^"]*cell-value[^"]*"[^>]*>(.*?)</\w+>'):
         for k, v in re.findall(pat, h, re.S):
-            k, v = txt(k)[:20], txt(v)[:500]
+            k, v = txt(k)[:20], txt(v)[:3000]
             if k and v and k not in f:
                 f[k] = v
     return f
@@ -367,6 +436,11 @@ def apply_detail(r, f):
     extras = pick("諸費用", "その他費用", "ほか", "月額費用")
     r["extras_text"] = extras[:300]
     r["extras"] = monthly_extras(extras)
+    everything = " ".join(f.values())
+    if re.search(r"エレベータ[ーｰ]?\s*[:：]?\s*(なし|無)", everything):
+        r["no_elevator"] = True
+    elif "エレベータ" in everything:
+        r["elevator"] = True
     r["detail_ok"] = True
 
 
@@ -393,6 +467,12 @@ def evaluate(r):
     total = r["rent"] + r["mgmt"] + r.get("extras", 0)
     r["total"] = total
     cond = r.get("conditions", "")
+    if r.get("no_elevator"):
+        kill.append("No elevator")
+    elif r.get("elevator"):
+        plus.append("Elevator")
+    else:
+        warn.append("Elevator not listed - ask before visiting")
     if total > BUDGET:
         kill.append(f"¥{total:,}/mo with extra fees")
     for pat, label in ((r"外国(人|籍)[^、。\s]{0,6}(不可|お断り)|日本(人|国籍)(のみ|限定)", "No foreigners"),
@@ -404,6 +484,8 @@ def evaluate(r):
             kill.append(label)
     if r.get("year") and r["year"] <= 2006:
         warn.append(f"Asbestos risk: built {r['year']} - ask for the survey")
+    if not r.get("year"):
+        warn.append("Build year unknown - ask about asbestos")
     if r.get("fixed_term"):
         warn.append("Fixed-term lease (定期借家)")
     if not r.get("detail_ok"):
@@ -435,7 +517,7 @@ def evaluate(r):
              + (25 if r.get("kachidoki") else 0)
              - 40 * len(kill))
     r.update(kill=kill, warn=warn, plus=plus, score=round(max(0, min(120, score)), 1),
-             verdict="reject" if kill else "watch" if r.get("fixed_term") else "match")
+             verdict="reject" if kill else "match" if r.get("elevator") else "watch")
     return r
 
 
@@ -446,6 +528,11 @@ def scan_source(name):
     for w in WARDS:
         try:
             got = [r for r in SOURCES[name](s, w) if in_scope(r)]
+        except Partial as e:
+            rows += [r for r in e.rows if in_scope(r)]
+            print(f"  {name}/{WARDS[w][0]} INCOMPLETE: {e}", flush=True)
+            fails = 0
+            continue
         except Exception as e:  # one bad ward or site must not lose the others
             print(f"  {name}/{WARDS[w][0]} INCOMPLETE: {e}", flush=True)
             fails += 1
@@ -525,6 +612,10 @@ def test():
     k = rec("t", "13102", "2", "u", "n", "東京都中央区晴海", ["A線/月島駅 徒歩12分", "大江戸線/勝どき駅 徒歩14分"],
             100000, 0, "", "", "1LDK", 40, 3, 2010)
     assert k["kachidoki"] and "NEAR KACHIDOKI" in evaluate(k)["plus"]
+    e = {**r, "elevator": False}
+    apply_detail(e, {"設備": "オートロック、エレベーター"})
+    assert e["elevator"] and evaluate({**e, "conditions": ""})["verdict"] == "match"
+    assert evaluate({**e, "elevator": False, "conditions": ""})["verdict"] == "watch"
     print("ok")
 
 
