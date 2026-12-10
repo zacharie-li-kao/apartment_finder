@@ -48,6 +48,8 @@ def session():
 
 
 def get(s, url, tries=3):
+    if "suumo.jp" in url:
+        tries = 2
     for i in range(tries):
         try:
             r = s.get(url, timeout=45)
@@ -60,7 +62,9 @@ def get(s, url, tries=3):
                 break  # retrying a missing page is pointless
         except requests.RequestException as e:
             err = type(e).__name__
-        time.sleep(4 * (i + 1))
+        if i + 1 < tries:
+            # SUUMO's block lifts only after about five quiet minutes
+            time.sleep(300 if "suumo.jp" in url else 4 * (i + 1))
     raise IOError(f"{err} {url}")
 
 
@@ -448,6 +452,8 @@ def fetch_details(rows):
     s = session()
     fails = 0
     for r in rows:
+        if r["source"] == "SUUMO":
+            time.sleep(6)
         try:
             apply_detail(r, fields(get(s, r["url"], tries=2)))
             fails = 0
