@@ -427,6 +427,10 @@ def fields(h):
             k, v = txt(k)[:20], txt(v)[:3000]
             if k and v and k not in f:
                 f[k] = v
+    # SUUMO lists equipment outside any table; bounded by the next heading so sidebars cannot match
+    m = re.search(r"部屋の特徴・設備(?:\s*</\w+>)*?\s*</h\d>(.*?)<h\d", h, re.S)
+    if m:
+        f["部屋の特徴・設備"] = txt(m.group(1))[:3000]
     return f
 
 
@@ -596,7 +600,8 @@ def main():
         merge(db, list(ex.map(scan_source, names)), now)
 
     todo = {}
-    for v in db.values():
+    # best first: SUUMO only gets through some of its backlog each cycle
+    for v in sorted(db.values(), key=lambda v: -evaluate(v)["score"]):
         if not v.get("gone") and not v.get("detail_ok") and "--no-details" not in args:
             todo.setdefault(v["source"], []).append(v)
     print(f"details to fetch: { {k: len(v) for k, v in todo.items()} }", flush=True)
@@ -636,6 +641,9 @@ def test():
     assert k["kachidoki"] and "NEAR KACHIDOKI" in evaluate(k)["plus"]
     e = {**r, "elevator": False}
     apply_detail(e, {"設備": "オートロック、エレベーター"})
+    page = '<h2><span>部屋の特徴・設備</span></h2><ul><li>エレベーター</li></ul><h2>x</h2>'
+    assert fields(page)["部屋の特徴・設備"] == "エレベーター"
+    assert not fields("<h2>部屋の特徴・設備</h2><p>a</p><h2>近隣</h2>エレベーター")["部屋の特徴・設備"].count("エレベ")
     assert e["elevator"] and evaluate({**e, "conditions": ""})["verdict"] == "match"
     assert evaluate({**e, "elevator": False, "conditions": ""})["verdict"] == "watch"
     page = ('<section class="c-building"><article class="c-cassette-list">'
