@@ -245,7 +245,7 @@ def parse_chintai(h, w):
                 one(r'c-cassette-list__spec">\s*<span>(.*?)</span>', a),
                 num(r"([\d.]+)", one(r'area-num">(.*?)</span>', a)),
                 floor_of(one(r'c-cassette-list__room">(.*?)</div>', a)),
-                year_of(age), elevator="#エレベーター<" in a))
+                year_of(age), **({"elevator": True} if "#エレベーター<" in a else {})))
     return out
 
 
@@ -622,6 +622,12 @@ def test():
     apply_detail(e, {"設備": "オートロック、エレベーター"})
     assert e["elevator"] and evaluate({**e, "conditions": ""})["verdict"] == "match"
     assert evaluate({**e, "elevator": False, "conditions": ""})["verdict"] == "watch"
+    page = ('<section class="c-building"><article class="c-cassette-list">'
+            '<a href="/detail/bk/X1/"></a></article></section>')
+    row = parse_chintai(page, "13107")[0]
+    old = {**row, "elevator": True, "detail_ok": True, "last_seen": "2026-01-01T00:00:00+09:00"}
+    kept = merge({row["id"]: old}, [("CHINTAI", [row], set())], "2026-01-02T00:00:00+09:00")
+    assert kept[row["id"]]["elevator"], "rescan erased the elevator"
     print("ok")
 
 
