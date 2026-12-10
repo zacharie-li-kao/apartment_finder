@@ -22,6 +22,9 @@ MAX_WALK = 15
 PURGE_DAYS = 7
 SUUMO_MINUTES = 30        # its five-minute block waits must not stall a whole cycle
 SUUMO_UNTIL = float("inf")
+# the cloud kills a command at 90 minutes, so a cycle must end and save well before
+LIST_MINUTES, DETAIL_MINUTES = 40, 60
+LIST_UNTIL = DETAIL_UNTIL = float("inf")
 
 # code -> (english, tier, suumo slug).  Tier 3 wards only count near a big station.
 WARDS = {
@@ -456,6 +459,8 @@ def fetch_details(rows):
     s = session()
     fails = 0
     for r in rows:
+        if time.time() > DETAIL_UNTIL:
+            return  # the rest are picked up by the next cycle
         if r["source"] == "SUUMO":
             time.sleep(6)
         try:
@@ -536,6 +541,9 @@ def scan_source(name):
     s = session()
     rows, done, fails = [], set(), 0
     for w in WARDS:
+        if time.time() > LIST_UNTIL:
+            print(f"  {name} INCOMPLETE: out of time before {WARDS[w][0]}", flush=True)
+            break
         try:
             got = [r for r in SOURCES[name](s, w) if in_scope(r)]
         except Partial as e:
@@ -576,8 +584,10 @@ def merge(db, results, now):
 
 
 def main():
-    global SUUMO_UNTIL
-    SUUMO_UNTIL = time.time() + SUUMO_MINUTES * 60
+    global SUUMO_UNTIL, LIST_UNTIL, DETAIL_UNTIL
+    start = time.time()
+    SUUMO_UNTIL = start + SUUMO_MINUTES * 60
+    LIST_UNTIL, DETAIL_UNTIL = start + LIST_MINUTES * 60, start + DETAIL_MINUTES * 60
     args = sys.argv[1:]
     names = [n for n in SOURCES if n in args] or list(SOURCES)
     db = json.load(open(DB, encoding="utf-8")) if os.path.exists(DB) else {}
@@ -641,6 +651,9 @@ def test():
         raise AssertionError("budget ignored")
     except IOError:
         pass
+    global LIST_UNTIL
+    LIST_UNTIL = 0
+    assert scan_source("Century21")[1:] == ([], set()), "a late scan must not delist"
     print("ok")
 
 
