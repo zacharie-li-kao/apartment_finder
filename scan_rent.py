@@ -20,6 +20,8 @@ BUDGET = 130_000          # rent + 管理費/共益費 + other monthly fees
 MIN_AREA, MIN_AREA_1DK = 30.0, 35.0
 MAX_WALK = 15
 PURGE_DAYS = 7
+SUUMO_MINUTES = 30        # its five-minute block waits must not stall a whole cycle
+SUUMO_UNTIL = float("inf")
 
 # code -> (english, tier, suumo slug).  Tier 3 wards only count near a big station.
 WARDS = {
@@ -50,6 +52,8 @@ def session():
 def get(s, url, tries=3):
     if "suumo.jp" in url:
         tries = 2
+        if time.time() > SUUMO_UNTIL:
+            raise IOError("SUUMO time budget used up")
     for i in range(tries):
         try:
             r = s.get(url, timeout=45)
@@ -572,6 +576,8 @@ def merge(db, results, now):
 
 
 def main():
+    global SUUMO_UNTIL
+    SUUMO_UNTIL = time.time() + SUUMO_MINUTES * 60
     args = sys.argv[1:]
     names = [n for n in SOURCES if n in args] or list(SOURCES)
     db = json.load(open(DB, encoding="utf-8")) if os.path.exists(DB) else {}
@@ -628,6 +634,13 @@ def test():
     old = {**row, "elevator": True, "detail_ok": True, "last_seen": "2026-01-01T00:00:00+09:00"}
     kept = merge({row["id"]: old}, [("CHINTAI", [row], set())], "2026-01-02T00:00:00+09:00")
     assert kept[row["id"]]["elevator"], "rescan erased the elevator"
+    global SUUMO_UNTIL
+    SUUMO_UNTIL = 0
+    try:
+        get(None, "https://suumo.jp/x")
+        raise AssertionError("budget ignored")
+    except IOError:
+        pass
     print("ok")
 
 
